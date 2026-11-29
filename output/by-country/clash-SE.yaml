@@ -25,8 +25,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: Github SE 03 ATSRSD
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github SE 04 ATSRSD
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github SE 05 ATSRSD
   type: vless
   server: ws.dhafhdtjdti.site
   port: 2053
@@ -40,35 +62,13 @@ proxies:
     path: /
     headers:
       Host: ws.dhafhdtjdti.site
-- name: Github SE 04 ATSRSD
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github SE 05 ATSRSD
+- name: Github SE 06 ATSRSD
   type: ss
   server: 138.199.55.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github SE 06 ATSRSD
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: Github SE 07 ATSRSD
   type: vless
   server: ws.dhafhdtjdti.site
@@ -84,6 +84,39 @@ proxies:
     headers:
       Host: ws.dhafhdtjdti.site
 - name: Github SE 08 ATSRSD
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github SE 09 ATSRSD
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github SE 10 ATSRSD
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github SE 11 ATSRSD
   type: vless
   server: 5.178.109.174
   port: 14430
@@ -109,6 +142,9 @@ proxy-groups:
   - Github SE 06 ATSRSD
   - Github SE 07 ATSRSD
   - Github SE 08 ATSRSD
+  - Github SE 09 ATSRSD
+  - Github SE 10 ATSRSD
+  - Github SE 11 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -122,5 +158,8 @@ proxy-groups:
   - Github SE 06 ATSRSD
   - Github SE 07 ATSRSD
   - Github SE 08 ATSRSD
+  - Github SE 09 ATSRSD
+  - Github SE 10 ATSRSD
+  - Github SE 11 ATSRSD
 rules:
 - MATCH,PROXIES
