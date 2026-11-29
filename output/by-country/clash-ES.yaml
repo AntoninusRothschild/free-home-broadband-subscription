@@ -6,6 +6,13 @@ log-level: info
 proxies:
 - name: Github ES 01 ATSRSD
   type: ss
+  server: 108.181.71.154
+  port: 15996
+  cipher: aes-128-gcm
+  password: 9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB
+  udp: true
+- name: Github ES 02 ATSRSD
+  type: ss
   server: 108.181.121.170
   port: 443
   cipher: chacha20-ietf-poly1305
@@ -17,11 +24,13 @@ proxy-groups:
   proxies:
   - AUTO
   - Github ES 01 ATSRSD
+  - Github ES 02 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - Github ES 01 ATSRSD
+  - Github ES 02 ATSRSD
 rules:
 - MATCH,PROXIES
