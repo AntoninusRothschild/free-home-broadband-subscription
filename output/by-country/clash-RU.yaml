@@ -5,13 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: Github RU 01 ATSRSD
-  type: ss
-  server: 90.156.203.62
-  port: 5112
-  cipher: chacha20-ietf-poly1305
-  password: VVlAff77CnAU43Aoc5j15Y
+  type: vless
+  server: 136.148.83.70
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aszbk-ru-78dc.my-fade.cloud
 - name: Github RU 02 ATSRSD
+  type: vless
+  server: 136.148.83.71
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: wccfu-ru-79dc.my-fade.cloud
+- name: Github RU 03 ATSRSD
+  type: ss
+  server: 194.87.69.12
+  port: 18443
+  cipher: aes-256-gcm
+  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
+  udp: true
+- name: Github RU 04 ATSRSD
   type: vless
   server: 136.148.83.69
   port: 443
@@ -20,83 +38,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: szqbx-ru-77dc.my-fade.cloud
-- name: Github RU 03 ATSRSD
-  type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-- name: Github RU 04 ATSRSD
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-- name: Github RU 05 ATSRSD
-  type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-- name: Github RU 06 ATSRSD
-  type: vless
-  server: 81.163.22.114
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-- name: Github RU 07 ATSRSD
-  type: ss
-  server: 194.87.69.12
-  port: 18443
-  cipher: aes-256-gcm
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
-  udp: true
-- name: Github RU 08 ATSRSD
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-- name: Github RU 09 ATSRSD
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: Github RU 10 ATSRSD
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-- name: Github RU 11 ATSRSD
-  type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: wccfu-ru-79dc.my-fade.cloud
 proxy-groups:
 - name: PROXIES
   type: select
@@ -106,13 +47,6 @@ proxy-groups:
   - Github RU 02 ATSRSD
   - Github RU 03 ATSRSD
   - Github RU 04 ATSRSD
-  - Github RU 05 ATSRSD
-  - Github RU 06 ATSRSD
-  - Github RU 07 ATSRSD
-  - Github RU 08 ATSRSD
-  - Github RU 09 ATSRSD
-  - Github RU 10 ATSRSD
-  - Github RU 11 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -122,12 +56,5 @@ proxy-groups:
   - Github RU 02 ATSRSD
   - Github RU 03 ATSRSD
   - Github RU 04 ATSRSD
-  - Github RU 05 ATSRSD
-  - Github RU 06 ATSRSD
-  - Github RU 07 ATSRSD
-  - Github RU 08 ATSRSD
-  - Github RU 09 ATSRSD
-  - Github RU 10 ATSRSD
-  - Github RU 11 ATSRSD
 rules:
 - MATCH,PROXIES
