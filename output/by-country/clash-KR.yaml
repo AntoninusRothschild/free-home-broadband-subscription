@@ -51,26 +51,13 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: Github KR 05 ATSRSD
-  type: vmess
-  server: 140.238.2.250
-  port: 443
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 3.38.152.104
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   udp: true
-  tls: false
-  skip-cert-verify: true
 - name: Github KR 06 ATSRSD
-  type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Github KR 07 ATSRSD
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -83,6 +70,16 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
+- name: Github KR 07 ATSRSD
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: Github KR 08 ATSRSD
   type: vless
   server: 152.69.226.63
@@ -98,29 +95,38 @@ proxies:
       Host: 152.69.226.63
 - name: Github KR 09 ATSRSD
   type: vless
-  server: 43.164.191.170
-  port: 443
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: krd.80782636.xyz
   network: ws
   ws-opts:
-    path: /kw7x2mq9
+    path: /
     headers:
-      Host: krd.80782636.xyz
+      Host: 152.69.226.63
 - name: Github KR 10 ATSRSD
   type: vmess
-  server: 140.238.2.250
-  port: 443
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
 - name: Github KR 11 ATSRSD
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Github KR 12 ATSRSD
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -133,6 +139,41 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
+- name: Github KR 13 ATSRSD
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: Github KR 14 ATSRSD
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Github KR 15 ATSRSD
+  type: vless
+  server: 151.245.106.49
+  port: 2053
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -149,6 +190,10 @@ proxy-groups:
   - Github KR 09 ATSRSD
   - Github KR 10 ATSRSD
   - Github KR 11 ATSRSD
+  - Github KR 12 ATSRSD
+  - Github KR 13 ATSRSD
+  - Github KR 14 ATSRSD
+  - Github KR 15 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -165,5 +210,9 @@ proxy-groups:
   - Github KR 09 ATSRSD
   - Github KR 10 ATSRSD
   - Github KR 11 ATSRSD
+  - Github KR 12 ATSRSD
+  - Github KR 13 ATSRSD
+  - Github KR 14 ATSRSD
+  - Github KR 15 ATSRSD
 rules:
 - MATCH,PROXIES

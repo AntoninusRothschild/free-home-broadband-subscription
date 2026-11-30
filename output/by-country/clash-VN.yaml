@@ -12,49 +12,17 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: Github VN 02 ATSRSD
-  type: vless
-  server: 221.133.21.135
-  port: 8444
-  uuid: 2144e802-a64f-4261-af53-41309fee1d99
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.bing.com
-  network: ws
-  ws-opts:
-    path: /tk
-    headers:
-      Host: 221.133.21.135
-- name: Github VN 03 ATSRSD
-  type: vless
-  server: 221.133.21.135
-  port: 8444
-  uuid: 2144e802-a64f-4261-af53-41309fee1d99
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.bing.com
-  network: ws
-  ws-opts:
-    path: /tk
-    headers:
-      Host: 221.133.21.135
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - Github VN 01 ATSRSD
-  - Github VN 02 ATSRSD
-  - Github VN 03 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - Github VN 01 ATSRSD
-  - Github VN 02 ATSRSD
-  - Github VN 03 ATSRSD
 rules:
 - MATCH,PROXIES
