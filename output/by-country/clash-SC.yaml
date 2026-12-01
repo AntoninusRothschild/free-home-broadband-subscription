@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: Github SC 01 ATSRSD
+  type: vless
+  server: 154.197.64.252
+  port: 443
+  uuid: 20b436fc-2c54-4248-b70d-14b8d6916d41
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: worker3.harijo3330.workers.dev
+  network: ws
+  ws-opts:
+    path: /HGCmKaXbRNqpZqMv
+    headers:
+      Host: worker3.harijo3330.workers.dev
+- name: Github SC 02 ATSRSD
   type: ss
   server: 45.207.207.25
   port: 443
@@ -17,11 +31,13 @@ proxy-groups:
   proxies:
   - AUTO
   - Github SC 01 ATSRSD
+  - Github SC 02 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - Github SC 01 ATSRSD
+  - Github SC 02 ATSRSD
 rules:
 - MATCH,PROXIES
