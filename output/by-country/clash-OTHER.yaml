@@ -6,20 +6,7 @@ log-level: info
 proxies:
 - name: Github OTHER 01 ATSRSD
   type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github OTHER 02 ATSRSD
-  type: vless
-  server: 172.64.155.209
+  server: chatgpt.com
   port: 443
   uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
@@ -31,48 +18,7 @@ proxies:
     path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
       Host: sinavm2.soft10.ir
-- name: Github OTHER 03 ATSRSD
-  type: vless
-  server: 104.24.225.89
-  port: 443
-  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: GhzO7q51sn2b5e2I1670V7dmx.paGES.DEv
-  network: ws
-  ws-opts:
-    path: /vl/c5R0DRvdSoEZO90UjW3StIJxLpFWZod?ed=2560
-    headers:
-      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
-- name: Github OTHER 04 ATSRSD
-  type: vless
-  server: 104.18.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: Github OTHER 05 ATSRSD
-  type: vless
-  server: 188.114.97.1
-  port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: orc.a56.me
-  network: ws
-  ws-opts:
-    path: /cdnws
-    headers:
-      Host: orc.a56.me
-- name: Github OTHER 06 ATSRSD
+- name: Github OTHER 02 ATSRSD
   type: vless
   server: 104.18.32.47
   port: 443
@@ -86,9 +32,51 @@ proxies:
     path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
       Host: sinavm2.soft10.ir
-- name: Github OTHER 07 ATSRSD
+- name: Github OTHER 03 ATSRSD
   type: vless
-  server: 172.64.146.66
+  server: 188.114.97.1
+  port: 443
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: orc.a56.me
+  network: ws
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
+- name: Github OTHER 04 ATSRSD
+  type: vless
+  server: 104.16.111.202
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: Github OTHER 05 ATSRSD
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sinavm2.soft10.ir
+  network: ws
+  ws-opts:
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    headers:
+      Host: sinavm2.soft10.ir
+- name: Github OTHER 06 ATSRSD
+  type: vless
+  server: 8.47.69.0
   port: 443
   uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
   udp: true
@@ -100,36 +88,22 @@ proxies:
     path: /vl-53580685
     headers:
       Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: Github OTHER 08 ATSRSD
+- name: Github OTHER 07 ATSRSD
   type: vmess
-  server: 172.64.229.21
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /lMnsZUN4/
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: Github OTHER 09 ATSRSD
-  type: vless
-  server: 104.21.6.251
-  port: 2087
-  uuid: 71748931-046a-4b26-a61f-81f87950fda5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vpn.parsvisit.org
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vpn.parsvisit.org
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -142,8 +116,6 @@ proxy-groups:
   - Github OTHER 05 ATSRSD
   - Github OTHER 06 ATSRSD
   - Github OTHER 07 ATSRSD
-  - Github OTHER 08 ATSRSD
-  - Github OTHER 09 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -156,7 +128,5 @@ proxy-groups:
   - Github OTHER 05 ATSRSD
   - Github OTHER 06 ATSRSD
   - Github OTHER 07 ATSRSD
-  - Github OTHER 08 ATSRSD
-  - Github OTHER 09 ATSRSD
 rules:
 - MATCH,PROXIES
