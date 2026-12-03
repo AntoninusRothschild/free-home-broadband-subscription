@@ -6,32 +6,22 @@ log-level: info
 proxies:
 - name: Github AU 01 ATSRSD
   type: vless
-  server: xray-e2vfrajc-workspace-obdg27.cloady.io
+  server: 82.117.225.12
   port: 443
-  uuid: a2fe6247-e0af-33e4-ffc8-32102454c573
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xray-e2vfrajc-workspace-obdg27.cloady.io
-  network: ws
-  ws-opts:
-    path: /a1d5764573bf8925
-    headers:
-      Host: xray-e2vfrajc-workspace-obdg27.cloady.io
+  servername: kuruish.org
 - name: Github AU 02 ATSRSD
   type: vless
-  server: 109.123.227.30
+  server: 82.117.225.12
   port: 443
-  uuid: a2fe6247-e0af-33e4-ffc8-32102454c573
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xray-e2vfrajc-workspace-obdg27.cloady.io
-  network: ws
-  ws-opts:
-    path: /a1d5764573bf8925
-    headers:
-      Host: xray-e2vfrajc-workspace-obdg27.cloady.io
+  servername: kuruish.org
 - name: Github AU 03 ATSRSD
   type: vless
   server: 82.117.225.12
@@ -41,48 +31,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: kuruish.org
-- name: Github AU 04 ATSRSD
-  type: vless
-  server: 109.123.227.30
-  port: 443
-  uuid: a2fe6247-e0af-33e4-ffc8-32102454c573
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xray-e2vfrajc-workspace-obdg27.cloady.io
-  network: ws
-  ws-opts:
-    path: /a1d5764573bf8925
-    headers:
-      Host: xray-e2vfrajc-workspace-obdg27.cloady.io
-- name: Github AU 05 ATSRSD
-  type: vless
-  server: xray-e2vfrajc-workspace-obdg27.cloady.io
-  port: 443
-  uuid: a2fe6247-e0af-33e4-ffc8-32102454c573
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xray-e2vfrajc-workspace-obdg27.cloady.io
-  network: ws
-  ws-opts:
-    path: /a1d5764573bf8925
-    headers:
-      Host: xray-e2vfrajc-workspace-obdg27.cloady.io
-- name: Github AU 06 ATSRSD
-  type: vless
-  server: 109.123.227.30
-  port: 443
-  uuid: a2fe6247-e0af-33e4-ffc8-32102454c573
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xray-e2vfrajc-workspace-obdg27.cloady.io
-  network: ws
-  ws-opts:
-    path: /a1d5764573bf8925
-    headers:
-      Host: xray-e2vfrajc-workspace-obdg27.cloady.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -91,9 +39,6 @@ proxy-groups:
   - Github AU 01 ATSRSD
   - Github AU 02 ATSRSD
   - Github AU 03 ATSRSD
-  - Github AU 04 ATSRSD
-  - Github AU 05 ATSRSD
-  - Github AU 06 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -102,8 +47,5 @@ proxy-groups:
   - Github AU 01 ATSRSD
   - Github AU 02 ATSRSD
   - Github AU 03 ATSRSD
-  - Github AU 04 ATSRSD
-  - Github AU 05 ATSRSD
-  - Github AU 06 ATSRSD
 rules:
 - MATCH,PROXIES

@@ -19,6 +19,14 @@ proxies:
       Host: 95.128.71.79
 - name: Github BY 02 ATSRSD
   type: vless
+  server: 178.172.227.124
+  port: 10443
+  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Github BY 03 ATSRSD
+  type: vless
   server: 178.172.227.228
   port: 14430
   uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
@@ -37,6 +45,7 @@ proxy-groups:
   - AUTO
   - Github BY 01 ATSRSD
   - Github BY 02 ATSRSD
+  - Github BY 03 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -44,5 +53,6 @@ proxy-groups:
   proxies:
   - Github BY 01 ATSRSD
   - Github BY 02 ATSRSD
+  - Github BY 03 ATSRSD
 rules:
 - MATCH,PROXIES
