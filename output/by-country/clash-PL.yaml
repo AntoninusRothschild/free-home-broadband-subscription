@@ -15,9 +15,39 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: Github PL 02 ATSRSD
   type: vless
+  server: a7dc6bg.pl7.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
+  servername: a7dc6bg.pl7.nodegate.club
+  client-fingerprint: firefox
+- name: Github PL 03 ATSRSD
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: Github PL 04 ATSRSD
+  type: vless
   server: 144.31.171.12
   port: 443
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: Github PL 05 ATSRSD
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
@@ -29,6 +59,9 @@ proxy-groups:
   - AUTO
   - Github PL 01 ATSRSD
   - Github PL 02 ATSRSD
+  - Github PL 03 ATSRSD
+  - Github PL 04 ATSRSD
+  - Github PL 05 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +69,8 @@ proxy-groups:
   proxies:
   - Github PL 01 ATSRSD
   - Github PL 02 ATSRSD
+  - Github PL 03 ATSRSD
+  - Github PL 04 ATSRSD
+  - Github PL 05 ATSRSD
 rules:
 - MATCH,PROXIES
