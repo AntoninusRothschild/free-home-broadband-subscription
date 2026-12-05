@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: Github LK 01 ATSRSD
   type: vless
-  server: 104.18.30.133
+  server: 170.114.46.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -19,71 +19,6 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 02 ATSRSD
   type: vless
-  server: 170.114.46.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 03 ATSRSD
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 04 ATSRSD
-  type: vless
-  server: 188.114.98.0
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 05 ATSRSD
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 06 ATSRSD
-  type: vless
-  server: 172.64.154.211
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 07 ATSRSD
-  type: vless
   server: Support.zoom.us
   port: 80
   uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
@@ -95,98 +30,7 @@ proxies:
     path: /@Mr_crazy_Heart_Hacker
     headers:
       Host: LK-FREE.crazyhearthacker.store
-- name: Github LK 08 ATSRSD
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 09 ATSRSD
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 10 ATSRSD
-  type: vless
-  server: 170.114.45.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 11 ATSRSD
-  type: vless
-  server: support.zoom.us
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 12 ATSRSD
-  type: vless
-  server: 188.114.98.0
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 13 ATSRSD
-  type: vless
-  server: 172.64.155.209
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 14 ATSRSD
-  type: vless
-  server: 170.114.45.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 15 ATSRSD
+- name: Github LK 03 ATSRSD
   type: vless
   server: 104.18.33.45
   port: 8080
@@ -199,9 +43,165 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: Github LK 16 ATSRSD
+- name: Github LK 04 ATSRSD
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 05 ATSRSD
+  type: vless
+  server: 172.64.150.28
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 06 ATSRSD
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 07 ATSRSD
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 08 ATSRSD
+  type: vless
+  server: 104.24.197.20
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 09 ATSRSD
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 10 ATSRSD
   type: vless
   server: support.zoom.us
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: lk-free.crazyhearthacker.store
+- name: Github LK 11 ATSRSD
+  type: vless
+  server: 172.64.146.66
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 12 ATSRSD
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 13 ATSRSD
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 14 ATSRSD
+  type: vless
+  server: 104.18.33.45
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 15 ATSRSD
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 16 ATSRSD
+  type: vless
+  server: 8.6.112.86
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -214,7 +214,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 17 ATSRSD
   type: vless
-  server: 172.64.146.66
+  server: 172.64.154.211
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -240,7 +240,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 19 ATSRSD
   type: vless
-  server: 170.114.46.6
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -253,7 +253,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 20 ATSRSD
   type: vless
-  server: support.zoom.us
+  server: 172.64.150.28
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -266,7 +266,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 21 ATSRSD
   type: vless
-  server: 8.6.112.4
+  server: 8.6.112.86
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -279,7 +279,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 22 ATSRSD
   type: vless
-  server: 104.18.33.45
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -292,20 +292,20 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 23 ATSRSD
   type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: support.zoom.us
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /@Mr_crazy_Heart_Hacker
     headers:
-      Host: free.nadun.store
+      Host: lk-free.crazyhearthacker.store
 - name: Github LK 24 ATSRSD
   type: vless
-  server: 170.114.45.6
+  server: 104.24.197.20
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -331,7 +331,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 26 ATSRSD
   type: vless
-  server: 104.18.32.47
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -344,7 +344,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 27 ATSRSD
   type: vless
-  server: 188.114.99.0
+  server: 104.18.32.47
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -357,7 +357,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 28 ATSRSD
   type: vless
-  server: 8.6.112.86
+  server: 104.18.41.190
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -370,7 +370,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 29 ATSRSD
   type: vless
-  server: 104.18.41.190
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -383,7 +383,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 30 ATSRSD
   type: vless
-  server: 104.18.32.47
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -396,7 +396,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 31 ATSRSD
   type: vless
-  server: 172.64.146.66
+  server: 104.16.149.244
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -409,7 +409,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 32 ATSRSD
   type: vless
-  server: 172.64.150.28
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -422,7 +422,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 33 ATSRSD
   type: vless
-  server: 8.6.112.86
+  server: 188.114.99.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -435,7 +435,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 34 ATSRSD
   type: vless
-  server: 172.64.155.209
+  server: 104.16.149.244
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -448,20 +448,20 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 35 ATSRSD
   type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
+    path: /
     headers:
-      Host: lk-free.crazyhearthacker.store
+      Host: free.nadun.store
 - name: Github LK 36 ATSRSD
   type: vless
-  server: 104.18.37.228
+  server: 104.18.32.47
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -474,7 +474,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 37 ATSRSD
   type: vless
-  server: 104.16.149.244
+  server: 172.64.154.211
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -487,7 +487,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 38 ATSRSD
   type: vless
-  server: 104.18.41.190
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -513,7 +513,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 40 ATSRSD
   type: vless
-  server: 170.114.46.6
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -526,7 +526,7 @@ proxies:
       Host: free.nadun.store
 - name: Github LK 41 ATSRSD
   type: vless
-  server: 170.114.46.6
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
