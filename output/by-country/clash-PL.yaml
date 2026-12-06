@@ -15,16 +15,13 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: Github PL 02 ATSRSD
   type: vless
-  server: a7dc6bg.pl7.nodegate.club
+  server: 144.31.171.12
   port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
-  servername: a7dc6bg.pl7.nodegate.club
-  client-fingerprint: firefox
+  servername: pl2.omgcloud.ru
 - name: Github PL 03 ATSRSD
   type: vless
   server: 144.31.171.20
@@ -36,9 +33,9 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: Github PL 04 ATSRSD
   type: vless
-  server: 144.31.171.12
+  server: 144.31.171.1
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
@@ -52,6 +49,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: Github PL 06 ATSRSD
+  type: vless
+  server: e60764t.pl2.safetunn.shop
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
+  servername: e60764t.pl2.safetunn.shop
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,6 +71,7 @@ proxy-groups:
   - Github PL 03 ATSRSD
   - Github PL 04 ATSRSD
   - Github PL 05 ATSRSD
+  - Github PL 06 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,5 +82,6 @@ proxy-groups:
   - Github PL 03 ATSRSD
   - Github PL 04 ATSRSD
   - Github PL 05 ATSRSD
+  - Github PL 06 ATSRSD
 rules:
 - MATCH,PROXIES
