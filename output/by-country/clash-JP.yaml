@@ -5,330 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: Github JP 01 ATSRSD
-  type: vless
-  server: 104.19.59.238
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-1yf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-1yf.pages.dev
-- name: Github JP 02 ATSRSD
-  type: ss
-  server: 138.2.6.122
-  port: 10001
-  cipher: aes-128-gcm
-  password: Vk1Zid3Cjybl80vYCWPk/g==
-  udp: true
-- name: Github JP 03 ATSRSD
-  type: vless
-  server: storage.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: storage.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: storage.plumstatic.com
-- name: Github JP 04 ATSRSD
-  type: vless
-  server: 104.19.17.17
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-3au.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-3au.pages.dev
-- name: Github JP 05 ATSRSD
-  type: ss
-  server: 8.216.18.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 06 ATSRSD
-  type: ss
-  server: 8.216.5.89
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 07 ATSRSD
-  type: ss
-  server: 8.216.1.127
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 08 ATSRSD
-  type: vless
-  server: 104.19.2.56
-  port: 8443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-dfq.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-dfq.pages.dev
-- name: Github JP 09 ATSRSD
-  type: vless
-  server: 104.17.175.77
-  port: 2096
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-46z.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-46z.pages.dev
-- name: Github JP 10 ATSRSD
-  type: vless
-  server: 62.106.75.37
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: Github JP 11 ATSRSD
-  type: vless
-  server: 172.66.214.19
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4de.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4de.pages.dev
-- name: Github JP 12 ATSRSD
-  type: vless
-  server: 104.18.42.2
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-eab.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-eab.pages.dev
-- name: Github JP 13 ATSRSD
-  type: vless
-  server: files2.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: files2.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: files2.plumstatic.com
-- name: Github JP 14 ATSRSD
-  type: ss
-  server: 8.211.129.80
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 15 ATSRSD
-  type: ss
-  server: 8.216.14.14
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 16 ATSRSD
-  type: ss
-  server: 47.91.15.175
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 17 ATSRSD
-  type: vless
-  server: 45.76.208.253
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-6sx.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-6sx.pages.dev
-- name: Github JP 18 ATSRSD
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: Github JP 19 ATSRSD
-  type: vless
-  server: icook.hk
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-2df.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-2df.pages.dev
-- name: Github JP 20 ATSRSD
-  type: ss
-  server: jpa.123069.xyz
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- name: Github JP 21 ATSRSD
-  type: ss
-  server: 47.74.41.139
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 22 ATSRSD
-  type: ss
-  server: 47.91.29.60
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 23 ATSRSD
-  type: ss
-  server: 8.216.16.102
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 24 ATSRSD
-  type: ss
-  server: 8.216.15.30
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 25 ATSRSD
-  type: ss
-  server: 8.216.15.55
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 26 ATSRSD
-  type: ss
-  server: 8.216.18.170
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 27 ATSRSD
-  type: vless
-  server: files2.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: files2.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: files2.plumstatic.com
-- name: Github JP 28 ATSRSD
-  type: ss
-  server: 8.216.8.176
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 29 ATSRSD
-  type: ss
-  server: 84.247.155.196
-  port: 443
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-- name: Github JP 30 ATSRSD
-  type: ss
-  server: 8.216.9.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 31 ATSRSD
-  type: ss
-  server: 8.216.18.173
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 32 ATSRSD
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: ''
-- name: Github JP 33 ATSRSD
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -343,7 +19,85 @@ proxies:
     path: /vless
     headers:
       Host: 168.110.63.247
-- name: Github JP 34 ATSRSD
+- name: Github JP 02 ATSRSD
+  type: ss
+  server: 8.209.198.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 03 ATSRSD
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: ''
+- name: Github JP 04 ATSRSD
+  type: vless
+  server: files2.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: files2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: files2.plumstatic.com
+- name: Github JP 05 ATSRSD
+  type: ss
+  server: 172.237.13.73
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: 86d13a1c9e334f6b9e0373de70c51847
+  udp: true
+- name: Github JP 06 ATSRSD
+  type: ss
+  server: 8.209.196.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 07 ATSRSD
+  type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 08 ATSRSD
+  type: ss
+  server: 8.216.6.223
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 09 ATSRSD
+  type: vless
+  server: files2.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: files2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: files2.plumstatic.com
+- name: Github JP 10 ATSRSD
   type: vless
   server: 185.200.66.193
   port: 443
@@ -357,21 +111,7 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: Github JP 35 ATSRSD
-  type: vless
-  server: jl78lp.cf.877774.xyz
-  port: 443
-  uuid: 2c366360-0333-4738-9423-6d5b378e3594
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jpa01.gg9901.uk
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: jpa01.gg9901.uk
-- name: Github JP 36 ATSRSD
+- name: Github JP 11 ATSRSD
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -386,140 +126,191 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: ''
-- name: Github JP 37 ATSRSD
+- name: Github JP 12 ATSRSD
   type: ss
-  server: 8.211.174.60
+  server: 47.245.40.193
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: Github JP 38 ATSRSD
-  type: vless
-  server: 172.66.0.118
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
+- name: Github JP 13 ATSRSD
+  type: ss
+  server: 8.216.11.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
+- name: Github JP 14 ATSRSD
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 15 ATSRSD
+  type: ss
+  server: 8.216.6.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 16 ATSRSD
+  type: ss
+  server: 8.216.9.142
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 17 ATSRSD
+  type: ss
+  server: 47.91.15.175
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 18 ATSRSD
+  type: ss
+  server: 8.216.3.160
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 19 ATSRSD
+  type: vmess
+  server: 172.111.146.64
+  port: 80
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
   skip-cert-verify: true
-  servername: proxytunnel-8u4.pages.dev
   network: ws
   ws-opts:
-    path: /
+    path: /vmess/
     headers:
-      Host: proxytunnel-8u4.pages.dev
-- name: Github JP 39 ATSRSD
-  type: ss
-  server: 8.216.8.84
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+      Host: ''
+- name: Github JP 20 ATSRSD
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
   udp: true
-- name: Github JP 40 ATSRSD
-  type: ss
-  server: 8.216.6.223
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 41 ATSRSD
-  type: ss
-  server: 8.216.17.52
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 42 ATSRSD
-  type: ss
-  server: 172.237.13.73
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: 86d13a1c9e334f6b9e0373de70c51847
-  udp: true
-- name: Github JP 43 ATSRSD
-  type: vless
-  server: 104.19.35.170
-  port: 8443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: proxytunnel-eab.pages.dev
   network: ws
   ws-opts:
-    path: /
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: proxytunnel-eab.pages.dev
-- name: Github JP 44 ATSRSD
-  type: vless
-  server: ctcc.cloudflare.seeck.cn
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-8u4.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-8u4.pages.dev
-- name: Github JP 45 ATSRSD
+      Host: 161.33.20.255
+- name: Github JP 21 ATSRSD
   type: ss
-  server: 8.216.7.10
-  port: 6666
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 46 ATSRSD
-  type: ss
-  server: 8.216.10.204
+  server: 8.216.9.190
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: Github JP 47 ATSRSD
+- name: Github JP 22 ATSRSD
   type: ss
   server: 8.209.249.190
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: Github JP 48 ATSRSD
+- name: Github JP 23 ATSRSD
   type: vless
-  server: 104.17.132.83
+  server: jl78lp.cf.877774.xyz
   port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
+  uuid: 2c366360-0333-4738-9423-6d5b378e3594
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxytunnel-54m.pages.dev
+  servername: jpa01.gg9901.uk
   network: ws
   ws-opts:
-    path: /
+    path: /images
     headers:
-      Host: proxytunnel-54m.pages.dev
-- name: Github JP 49 ATSRSD
+      Host: jpa01.gg9901.uk
+- name: Github JP 24 ATSRSD
   type: ss
-  server: 168.138.205.100
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
+  server: 8.216.15.55
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-- name: Github JP 50 ATSRSD
-  type: vless
-  server: 104.18.47.121
-  port: 2053
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
+- name: Github JP 25 ATSRSD
+  type: ss
+  server: 8.216.16.102
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4ue.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4ue.pages.dev
-- name: Github JP 51 ATSRSD
+- name: Github JP 26 ATSRSD
+  type: ss
+  server: 8.216.5.89
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 27 ATSRSD
+  type: ss
+  server: 47.74.9.21
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 28 ATSRSD
+  type: ss
+  server: 8.216.16.98
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 29 ATSRSD
+  type: ss
+  server: 103.115.18.88
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 0B3jjobcauNj7T9MQvjvls
+  udp: true
+- name: Github JP 30 ATSRSD
+  type: ss
+  server: 8.216.15.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 31 ATSRSD
+  type: ss
+  server: 8.216.9.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 32 ATSRSD
+  type: ss
+  server: 8.216.8.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 33 ATSRSD
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 34 ATSRSD
+  type: ss
+  server: 8.216.17.52
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 35 ATSRSD
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -534,60 +325,25 @@ proxies:
     path: /vless
     headers:
       Host: 168.110.63.247
-- name: Github JP 52 ATSRSD
-  type: ss
-  server: 8.216.14.94
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 53 ATSRSD
-  type: ss
-  server: 8.216.7.48
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 54 ATSRSD
-  type: ss
-  server: 8.216.8.185
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 55 ATSRSD
-  type: ss
-  server: 8.211.174.191
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 56 ATSRSD
+- name: Github JP 36 ATSRSD
   type: vless
-  server: 104.26.3.242
-  port: 2083
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
+  server: storage.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxytunnel-bnp.pages.dev
+  servername: storage.plumstatic.com
   network: ws
   ws-opts:
-    path: /
+    path: /ws
     headers:
-      Host: proxytunnel-bnp.pages.dev
-- name: Github JP 57 ATSRSD
-  type: ss
-  server: 8.216.9.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 58 ATSRSD
+      Host: storage.plumstatic.com
+- name: Github JP 37 ATSRSD
   type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
   alterId: 0
   cipher: auto
   udp: true
@@ -595,10 +351,53 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /vless
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: Github JP 38 ATSRSD
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 39 ATSRSD
+  type: vless
+  server: 62.106.70.68
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: Github JP 40 ATSRSD
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: ''
-- name: Github JP 59 ATSRSD
+- name: Github JP 41 ATSRSD
+  type: ss
+  server: 138.2.6.122
+  port: 10001
+  cipher: aes-128-gcm
+  password: Vk1Zid3Cjybl80vYCWPk/g==
+  udp: true
+- name: Github JP 42 ATSRSD
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -613,14 +412,129 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
-- name: Github JP 60 ATSRSD
+- name: Github JP 43 ATSRSD
   type: ss
-  server: 172.237.13.73
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: 86d13a1c9e334f6b9e0373de70c51847
+  server: jpa.123069.xyz
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
   udp: true
-- name: Github JP 61 ATSRSD
+- name: Github JP 44 ATSRSD
+  type: ss
+  server: 8.216.10.204
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 45 ATSRSD
+  type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 46 ATSRSD
+  type: ss
+  server: 47.74.17.125
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 47 ATSRSD
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: ''
+- name: Github JP 48 ATSRSD
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: Github JP 49 ATSRSD
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: Github JP 50 ATSRSD
+  type: ss
+  server: 8.216.8.185
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 51 ATSRSD
+  type: ss
+  server: 47.91.2.13
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 52 ATSRSD
+  type: ss
+  server: 47.74.0.207
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 53 ATSRSD
+  type: ss
+  server: 8.216.8.135
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 54 ATSRSD
+  type: ss
+  server: 8.216.7.10
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 55 ATSRSD
+  type: ss
+  server: 47.91.15.111
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 56 ATSRSD
+  type: ss
+  server: 8.216.8.0
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 57 ATSRSD
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -635,155 +549,14 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: ''
-- name: Github JP 62 ATSRSD
-  type: vmess
-  server: 172.111.146.64
-  port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: zoom.us
-- name: Github JP 63 ATSRSD
-  type: ss
-  server: 8.209.221.90
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 64 ATSRSD
-  type: vless
-  server: 104.19.34.83
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-7lu.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-7lu.pages.dev
-- name: Github JP 65 ATSRSD
-  type: ss
-  server: 8.209.199.75
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 66 ATSRSD
-  type: ss
-  server: 8.216.9.41
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 67 ATSRSD
-  type: ss
-  server: 47.91.18.202
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 68 ATSRSD
-  type: vless
-  server: cloudflare.182682.xyz
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-bea.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-bea.pages.dev
-- name: Github JP 69 ATSRSD
-  type: ss
-  server: ipv4.ap-northeast-1.aws.proxy.moslb.com
-  port: 8087
-  cipher: chacha20-ietf-poly1305
-  password: fuckfuckxjpgfw
-  udp: true
-- name: Github JP 70 ATSRSD
-  type: vless
-  server: 172.66.129.216
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4qk.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4qk.pages.dev
-- name: Github JP 71 ATSRSD
-  type: ss
-  server: 8.216.5.230
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 72 ATSRSD
-  type: ss
-  server: 8.216.8.135
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 73 ATSRSD
-  type: ss
-  server: 8.209.222.150
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 74 ATSRSD
-  type: vless
-  server: 172.66.213.104
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4kl.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4kl.pages.dev
-- name: Github JP 75 ATSRSD
+- name: Github JP 58 ATSRSD
   type: ss
   server: 84.247.155.196
-  port: 80
+  port: 443
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
   udp: true
-- name: Github JP 76 ATSRSD
-  type: ss
-  server: 103.115.18.88
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 0B3jjobcauNj7T9MQvjvls
-  udp: true
-- name: Github JP 77 ATSRSD
-  type: ss
-  server: 8.216.0.168
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: Github JP 78 ATSRSD
+- name: Github JP 59 ATSRSD
   type: vless
   server: storage.plumstatic.com
   port: 443
@@ -797,50 +570,70 @@ proxies:
     path: /ws
     headers:
       Host: storage.plumstatic.com
-- name: Github JP 79 ATSRSD
-  type: vless
-  server: 104.16.152.254
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4lx.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4lx.pages.dev
-- name: Github JP 80 ATSRSD
-  type: vless
-  server: 168.110.21.56
-  port: 18461
-  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Github JP 81 ATSRSD
-  type: vless
-  server: 62.106.70.68
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: Github JP 82 ATSRSD
+- name: Github JP 60 ATSRSD
   type: ss
-  server: 8.216.17.19
+  server: 8.216.8.84
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: Github JP 83 ATSRSD
+- name: Github JP 61 ATSRSD
+  type: ss
+  server: 8.216.3.83
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 62 ATSRSD
+  type: ss
+  server: 8.211.131.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 63 ATSRSD
+  type: ss
+  server: 172.237.13.73
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: 86d13a1c9e334f6b9e0373de70c51847
+  udp: true
+- name: Github JP 64 ATSRSD
+  type: ss
+  server: 8.216.9.41
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 65 ATSRSD
+  type: ss
+  server: 8.209.221.183
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 66 ATSRSD
+  type: vless
+  server: 104.18.32.1
+  port: 443
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vless.kingdudu.top
+  network: ws
+  ws-opts:
+    path: /vless-cf-ws
+    headers:
+      Host: vless.kingdudu.top
+- name: Github JP 67 ATSRSD
+  type: ss
+  server: 47.74.18.249
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: Github JP 68 ATSRSD
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -854,21 +647,21 @@ proxies:
   ws-opts:
     path: /vless
     headers:
-      Host: 168.110.63.247
-- name: Github JP 84 ATSRSD
+      Host: ''
+- name: Github JP 69 ATSRSD
   type: vless
-  server: 104.19.51.96
+  server: 62.106.75.37
   port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxytunnel-mbf.pages.dev
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: proxytunnel-mbf.pages.dev
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -943,21 +736,6 @@ proxy-groups:
   - Github JP 67 ATSRSD
   - Github JP 68 ATSRSD
   - Github JP 69 ATSRSD
-  - Github JP 70 ATSRSD
-  - Github JP 71 ATSRSD
-  - Github JP 72 ATSRSD
-  - Github JP 73 ATSRSD
-  - Github JP 74 ATSRSD
-  - Github JP 75 ATSRSD
-  - Github JP 76 ATSRSD
-  - Github JP 77 ATSRSD
-  - Github JP 78 ATSRSD
-  - Github JP 79 ATSRSD
-  - Github JP 80 ATSRSD
-  - Github JP 81 ATSRSD
-  - Github JP 82 ATSRSD
-  - Github JP 83 ATSRSD
-  - Github JP 84 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1032,20 +810,5 @@ proxy-groups:
   - Github JP 67 ATSRSD
   - Github JP 68 ATSRSD
   - Github JP 69 ATSRSD
-  - Github JP 70 ATSRSD
-  - Github JP 71 ATSRSD
-  - Github JP 72 ATSRSD
-  - Github JP 73 ATSRSD
-  - Github JP 74 ATSRSD
-  - Github JP 75 ATSRSD
-  - Github JP 76 ATSRSD
-  - Github JP 77 ATSRSD
-  - Github JP 78 ATSRSD
-  - Github JP 79 ATSRSD
-  - Github JP 80 ATSRSD
-  - Github JP 81 ATSRSD
-  - Github JP 82 ATSRSD
-  - Github JP 83 ATSRSD
-  - Github JP 84 ATSRSD
 rules:
 - MATCH,PROXIES

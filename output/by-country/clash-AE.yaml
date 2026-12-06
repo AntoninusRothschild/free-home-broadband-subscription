@@ -13,19 +13,6 @@ proxies:
   udp: true
 - name: Github AE 02 ATSRSD
   type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: Github AE 03 ATSRSD
-  type: vless
   server: static.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
@@ -38,9 +25,16 @@ proxies:
     path: /ws
     headers:
       Host: static.plumstatic.com
-- name: Github AE 04 ATSRSD
+- name: Github AE 03 ATSRSD
   type: ss
   server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github AE 04 ATSRSD
+  type: ss
+  server: 151.241.19.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -86,18 +80,59 @@ proxies:
       Host: 95.174.68.188
 - name: Github AE 08 ATSRSD
   type: vless
-  server: blob.plumstatic.com
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: Github AE 09 ATSRSD
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: Github AE 10 ATSRSD
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: Github AE 11 ATSRSD
+  type: ss
+  server: 89.125.151.127
   port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+  udp: true
+- name: Github AE 12 ATSRSD
+  type: vless
+  server: 217.60.147.54
+  port: 443
+  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: blob.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: blob.plumstatic.com
+  servername: 217.60.147.54
 proxy-groups:
 - name: PROXIES
   type: select
@@ -111,6 +146,10 @@ proxy-groups:
   - Github AE 06 ATSRSD
   - Github AE 07 ATSRSD
   - Github AE 08 ATSRSD
+  - Github AE 09 ATSRSD
+  - Github AE 10 ATSRSD
+  - Github AE 11 ATSRSD
+  - Github AE 12 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -124,5 +163,9 @@ proxy-groups:
   - Github AE 06 ATSRSD
   - Github AE 07 ATSRSD
   - Github AE 08 ATSRSD
+  - Github AE 09 ATSRSD
+  - Github AE 10 ATSRSD
+  - Github AE 11 ATSRSD
+  - Github AE 12 ATSRSD
 rules:
 - MATCH,PROXIES

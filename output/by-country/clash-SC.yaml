@@ -15,23 +15,14 @@ proxies:
   servername: 45.145.56.78
 - name: Github SC 02 ATSRSD
   type: vless
-  server: 45.145.56.134
+  server: 45.145.56.45
   port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: de5.omgcloud.ru
+  servername: 45.145.56.78
 - name: Github SC 03 ATSRSD
-  type: vless
-  server: 45.145.56.134
-  port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de5.omgcloud.ru
-- name: Github SC 04 ATSRSD
   type: vless
   server: 45.145.56.45
   port: 443
@@ -40,16 +31,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
-- name: Github SC 05 ATSRSD
-  type: vless
-  server: 45.145.56.134
-  port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de5.omgcloud.ru
-- name: Github SC 06 ATSRSD
+- name: Github SC 04 ATSRSD
   type: vless
   server: 45.145.56.45
   port: 443
@@ -67,8 +49,6 @@ proxy-groups:
   - Github SC 02 ATSRSD
   - Github SC 03 ATSRSD
   - Github SC 04 ATSRSD
-  - Github SC 05 ATSRSD
-  - Github SC 06 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,7 +58,5 @@ proxy-groups:
   - Github SC 02 ATSRSD
   - Github SC 03 ATSRSD
   - Github SC 04 ATSRSD
-  - Github SC 05 ATSRSD
-  - Github SC 06 ATSRSD
 rules:
 - MATCH,PROXIES
