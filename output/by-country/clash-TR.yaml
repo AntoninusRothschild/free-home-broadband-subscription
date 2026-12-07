@@ -12,26 +12,17 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: Github TR 02 ATSRSD
-  type: ss
-  server: 194.87.41.228
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: JU2q16VbzePsdasZEbPXWT
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - Github TR 01 ATSRSD
-  - Github TR 02 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - Github TR 01 ATSRSD
-  - Github TR 02 ATSRSD
 rules:
 - MATCH,PROXIES

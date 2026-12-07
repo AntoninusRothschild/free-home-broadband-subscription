@@ -6,17 +6,36 @@ log-level: info
 proxies:
 - name: Github ES 01 ATSRSD
   type: vless
-  server: 196.242.3.9
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: firefox
 - name: Github ES 02 ATSRSD
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: edge
+- name: Github ES 03 ATSRSD
+  type: ss
+  server: 108.181.121.178
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+  udp: true
+- name: Github ES 04 ATSRSD
   type: ss
   server: 108.181.121.170
   port: 443
@@ -30,6 +49,8 @@ proxy-groups:
   - AUTO
   - Github ES 01 ATSRSD
   - Github ES 02 ATSRSD
+  - Github ES 03 ATSRSD
+  - Github ES 04 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -37,5 +58,7 @@ proxy-groups:
   proxies:
   - Github ES 01 ATSRSD
   - Github ES 02 ATSRSD
+  - Github ES 03 ATSRSD
+  - Github ES 04 ATSRSD
 rules:
 - MATCH,PROXIES
