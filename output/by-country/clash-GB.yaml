@@ -6,26 +6,20 @@ log-level: info
 proxies:
 - name: Github GB 01 ATSRSD
   type: ss
-  server: 185.176.206.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
 - name: Github GB 02 ATSRSD
-  type: ss
-  server: 185.176.206.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   udp: true
+  tls: false
+  skip-cert-verify: true
 - name: Github GB 03 ATSRSD
-  type: ss
-  server: 38.114.120.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github GB 04 ATSRSD
   type: vless
   server: 46.250.250.149
   port: 2053
@@ -36,58 +30,42 @@ proxies:
   reality-opts:
     public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
   servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: Github GB 05 ATSRSD
-  type: vmess
-  server: 57.129.132.223
-  port: 80
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  alterId: 0
-  cipher: auto
+  client-fingerprint: edge
+- name: Github GB 04 ATSRSD
+  type: vless
+  server: 46.250.240.80
+  port: 2053
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/?ed
-    headers:
-      Host: google.com
-- name: Github GB 06 ATSRSD
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: Github GB 05 ATSRSD
   type: ss
   server: 198.244.201.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github GB 07 ATSRSD
+- name: Github GB 06 ATSRSD
   type: ss
-  server: 141.98.101.178
+  server: 66.163.117.245
   port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: Github GB 08 ATSRSD
-  type: ss
-  server: 198.244.202.215
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github GB 09 ATSRSD
-  type: ss
-  server: 82.38.31.218
-  port: 8080
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  password: n87cM0Lv7Y3T
   udp: true
-- name: Github GB 10 ATSRSD
-  type: ss
-  server: 142.202.51.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Github GB 07 ATSRSD
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   udp: true
-- name: Github GB 11 ATSRSD
+  tls: false
+  skip-cert-verify: true
+- name: Github GB 08 ATSRSD
   type: vless
   server: 46.250.250.149
   port: 2053
@@ -99,7 +77,7 @@ proxies:
     public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: Github GB 12 ATSRSD
+- name: Github GB 09 ATSRSD
   type: vless
   server: 46.250.250.149
   port: 2053
@@ -110,25 +88,27 @@ proxies:
   reality-opts:
     public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
   servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: Github GB 13 ATSRSD
+  client-fingerprint: firefox
+- name: Github GB 10 ATSRSD
   type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Github GB 14 ATSRSD
-  type: vless
-  server: 51.38.71.147
-  port: 8443
-  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+  server: 46.250.240.80
+  port: 2053
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: node-uk.connectsuite.org
-- name: Github GB 15 ATSRSD
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+  servername: www.cloudflare.com
+  client-fingerprint: safari
+- name: Github GB 11 ATSRSD
+  type: ss
+  server: 94.156.250.148
+  port: 7001
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+  udp: true
+- name: Github GB 12 ATSRSD
   type: vless
   server: 57.129.131.200
   port: 4443
@@ -136,7 +116,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: Github GB 16 ATSRSD
+- name: Github GB 13 ATSRSD
   type: vmess
   server: 142.202.51.42
   port: 1270
@@ -147,30 +127,52 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: Github GB 14 ATSRSD
+  type: vless
+  server: 46.250.250.149
+  port: 2053
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: Github GB 15 ATSRSD
+  type: ss
+  server: 38.114.120.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github GB 16 ATSRSD
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: Github GB 17 ATSRSD
   type: vless
-  server: 46.250.240.80
+  server: 46.250.250.149
   port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: ios
 - name: Github GB 18 ATSRSD
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  type: ss
+  server: 185.176.206.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
 - name: Github GB 19 ATSRSD
   type: vless
   server: 46.250.240.80
@@ -182,50 +184,15 @@ proxies:
   reality-opts:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
   servername: www.cloudflare.com
-  client-fingerprint: safari
+  client-fingerprint: random
 - name: Github GB 20 ATSRSD
-  type: vmess
-  server: 149.7.16.228
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: Github GB 21 ATSRSD
-  type: vless
-  server: node-uk.connectsuite.org
-  port: 8443
-  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: node-uk.connectsuite.org
-- name: Github GB 22 ATSRSD
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Github GB 23 ATSRSD
   type: ss
-  server: 38.114.120.221
+  server: 198.244.202.215
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github GB 24 ATSRSD
-  type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: Github GB 25 ATSRSD
+- name: Github GB 21 ATSRSD
   type: vless
   server: 46.250.240.80
   port: 2053
@@ -236,8 +203,34 @@ proxies:
   reality-opts:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: Github GB 26 ATSRSD
+  client-fingerprint: edge
+- name: Github GB 22 ATSRSD
+  type: ss
+  server: 185.176.206.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github GB 23 ATSRSD
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: Github GB 24 ATSRSD
+  type: vless
+  server: 46.250.240.80
+  port: 2053
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+  servername: www.cloudflare.com
+  client-fingerprint: ios
+- name: Github GB 25 ATSRSD
   type: vless
   server: 46.250.250.149
   port: 2053
@@ -248,26 +241,42 @@ proxies:
   reality-opts:
     public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: Github GB 27 ATSRSD
+  client-fingerprint: ios
+- name: Github GB 26 ATSRSD
   type: ss
-  server: leviko-gb2035.shopingggg.ir
+  server: 142.202.51.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github GB 28 ATSRSD
+- name: Github GB 27 ATSRSD
   type: vless
-  server: 46.250.240.80
+  server: 46.250.250.149
   port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
   servername: www.cloudflare.com
-  client-fingerprint: safari
+  client-fingerprint: edge
+- name: Github GB 28 ATSRSD
+  type: vmess
+  server: uk01a.anyco.vip
+  port: 443
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.bing.com
+  network: ws
+  ws-opts:
+    path: /ccLS/fsldse_192.m3u8
+    headers:
+      Host: www.bing.com
 - name: Github GB 29 ATSRSD
   type: vless
   server: 46.250.240.80
@@ -279,33 +288,30 @@ proxies:
   reality-opts:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
   servername: www.cloudflare.com
-  client-fingerprint: edge
+  client-fingerprint: firefox
 - name: Github GB 30 ATSRSD
+  type: vless
+  server: 51.38.71.147
+  port: 8443
+  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: node-uk.connectsuite.org
+- name: Github GB 31 ATSRSD
   type: ss
-  server: 142.202.51.22
+  server: 38.114.120.221
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github GB 31 ATSRSD
+- name: Github GB 32 ATSRSD
   type: ss
-  server: 82.38.31.178
+  server: 82.38.31.190
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: Github GB 32 ATSRSD
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
 - name: Github GB 33 ATSRSD
   type: vless
   server: 46.250.250.149
@@ -317,103 +323,8 @@ proxies:
   reality-opts:
     public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
   servername: www.cloudflare.com
-  client-fingerprint: edge
+  client-fingerprint: safari
 - name: Github GB 34 ATSRSD
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: edge
-- name: Github GB 35 ATSRSD
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: Github GB 36 ATSRSD
-  type: ss
-  server: 66.163.117.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  udp: true
-- name: Github GB 37 ATSRSD
-  type: ss
-  server: 66.163.117.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  udp: true
-- name: Github GB 38 ATSRSD
-  type: ss
-  server: 82.38.31.198
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: Github GB 39 ATSRSD
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: edge
-- name: Github GB 40 ATSRSD
-  type: ss
-  server: 82.38.31.180
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: Github GB 41 ATSRSD
-  type: ss
-  server: 82.38.31.217
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: Github GB 42 ATSRSD
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: ios
-- name: Github GB 43 ATSRSD
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: ios
-- name: Github GB 44 ATSRSD
   type: vless
   server: 46.250.240.80
   port: 2053
@@ -425,14 +336,7 @@ proxies:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: Github GB 45 ATSRSD
-  type: ss
-  server: 82.38.31.205
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: Github GB 46 ATSRSD
+- name: Github GB 35 ATSRSD
   type: vless
   server: 46.250.240.80
   port: 2053
@@ -444,6 +348,109 @@ proxies:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
   servername: www.cloudflare.com
   client-fingerprint: ios
+- name: Github GB 36 ATSRSD
+  type: vless
+  server: 46.250.240.80
+  port: 2053
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+  servername: www.cloudflare.com
+  client-fingerprint: safari
+- name: Github GB 37 ATSRSD
+  type: ss
+  server: 82.38.31.204
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: Github GB 38 ATSRSD
+  type: vless
+  server: 46.250.250.149
+  port: 2053
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: Github GB 39 ATSRSD
+  type: ss
+  server: 198.244.202.215
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github GB 40 ATSRSD
+  type: vless
+  server: 46.250.250.149
+  port: 2053
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: Github GB 41 ATSRSD
+  type: vless
+  server: node-uk.connectsuite.org
+  port: 8443
+  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: node-uk.connectsuite.org
+- name: Github GB 42 ATSRSD
+  type: vless
+  server: 46.250.240.80
+  port: 2053
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+- name: Github GB 43 ATSRSD
+  type: vmess
+  server: 149.7.16.228
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github GB 44 ATSRSD
+  type: ss
+  server: 82.38.31.201
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: Github GB 45 ATSRSD
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+- name: Github GB 46 ATSRSD
+  type: ss
+  server: 82.38.31.207
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
