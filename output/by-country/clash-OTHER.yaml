@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: Github OTHER 01 ATSRSD
   type: vless
-  server: 8.6.112.86
+  server: 104.16.148.244
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -19,7 +19,7 @@ proxies:
       Host: free.nadun.store
 - name: Github OTHER 02 ATSRSD
   type: vless
-  server: 104.18.37.228
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -30,62 +30,6 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: Github OTHER 03 ATSRSD
-  type: vless
-  server: cloudzy.tvbs747.eu.cc
-  port: 443
-  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cloudzy.tvbs747.eu.cc
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: cloudzy.tvbs747.eu.cc
-- name: Github OTHER 04 ATSRSD
-  type: vless
-  server: 172.67.203.93
-  port: 443
-  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: gemini.mrparazit.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: gemini.mrparazit.dev
-- name: Github OTHER 05 ATSRSD
-  type: vless
-  server: 104.16.10.72
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: Github OTHER 06 ATSRSD
-  type: vless
-  server: 104.21.52.198
-  port: 443
-  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: gemini.mrparazit.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: gemini.mrparazit.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,10 +37,6 @@ proxy-groups:
   - AUTO
   - Github OTHER 01 ATSRSD
   - Github OTHER 02 ATSRSD
-  - Github OTHER 03 ATSRSD
-  - Github OTHER 04 ATSRSD
-  - Github OTHER 05 ATSRSD
-  - Github OTHER 06 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -104,9 +44,5 @@ proxy-groups:
   proxies:
   - Github OTHER 01 ATSRSD
   - Github OTHER 02 ATSRSD
-  - Github OTHER 03 ATSRSD
-  - Github OTHER 04 ATSRSD
-  - Github OTHER 05 ATSRSD
-  - Github OTHER 06 ATSRSD
 rules:
 - MATCH,PROXIES
