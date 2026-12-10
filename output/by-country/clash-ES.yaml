@@ -5,12 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: Github ES 01 ATSRSD
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: chrome
 - name: Github ES 02 ATSRSD
   type: vless
   server: 212.227.235.66
@@ -22,19 +27,14 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: Github ES 03 ATSRSD
-  type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
-  client-fingerprint: chrome
 - name: Github ES 04 ATSRSD
   type: vless
   server: 212.227.235.66
@@ -46,7 +46,67 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
+  client-fingerprint: safari
+- name: Github ES 05 ATSRSD
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: random
+- name: Github ES 06 ATSRSD
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: Github ES 07 ATSRSD
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
   client-fingerprint: firefox
+- name: Github ES 08 ATSRSD
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: ios
+- name: Github ES 09 ATSRSD
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,6 +116,11 @@ proxy-groups:
   - Github ES 02 ATSRSD
   - Github ES 03 ATSRSD
   - Github ES 04 ATSRSD
+  - Github ES 05 ATSRSD
+  - Github ES 06 ATSRSD
+  - Github ES 07 ATSRSD
+  - Github ES 08 ATSRSD
+  - Github ES 09 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -65,5 +130,10 @@ proxy-groups:
   - Github ES 02 ATSRSD
   - Github ES 03 ATSRSD
   - Github ES 04 ATSRSD
+  - Github ES 05 ATSRSD
+  - Github ES 06 ATSRSD
+  - Github ES 07 ATSRSD
+  - Github ES 08 ATSRSD
+  - Github ES 09 ATSRSD
 rules:
 - MATCH,PROXIES

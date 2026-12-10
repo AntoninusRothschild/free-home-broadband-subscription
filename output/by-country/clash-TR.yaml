@@ -5,11 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: Github TR 01 ATSRSD
+  type: vless
+  server: 45.141.148.251
+  port: 2087
+  uuid: a12875f4-5f79-463c-8f16-6b4099ccb24c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.141.148.251
+  network: ws
+  ws-opts:
+    path: /yt-28aa510a
+    headers:
+      Host: 45.141.148.251
+- name: Github TR 02 ATSRSD
   type: ss
   server: 107.161.174.215
   port: 2089
   cipher: chacha20-ietf-poly1305
   password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  udp: true
+- name: Github TR 03 ATSRSD
+  type: ss
+  server: 107.161.174.215
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -17,11 +38,15 @@ proxy-groups:
   proxies:
   - AUTO
   - Github TR 01 ATSRSD
+  - Github TR 02 ATSRSD
+  - Github TR 03 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - Github TR 01 ATSRSD
+  - Github TR 02 ATSRSD
+  - Github TR 03 ATSRSD
 rules:
 - MATCH,PROXIES

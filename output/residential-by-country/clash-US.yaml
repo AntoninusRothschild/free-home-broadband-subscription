@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: Github US 01 (家宽) ATSRSD
   type: vless
+  server: 172.66.44.211
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: wk1.f1w.de5.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wk1.f1w.de5.net
+- name: Github US 02 (家宽) ATSRSD
+  type: vless
   server: 2.27.243.120
   port: 443
   uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
@@ -19,11 +33,13 @@ proxy-groups:
   proxies:
   - AUTO
   - Github US 01 (家宽) ATSRSD
+  - Github US 02 (家宽) ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - Github US 01 (家宽) ATSRSD
+  - Github US 02 (家宽) ATSRSD
 rules:
 - MATCH,PROXIES
