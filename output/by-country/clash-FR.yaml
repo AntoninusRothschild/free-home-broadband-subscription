@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: Github FR 01 ATSRSD
   type: vmess
-  server: 46.105.222.153
+  server: 46.105.222.155
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,7 +17,32 @@ proxies:
   servername: xmfhlpy.com
 - name: Github FR 02 ATSRSD
   type: vmess
-  server: 172.99.189.239
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github FR 03 ATSRSD
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: Github FR 04 ATSRSD
+  type: vmess
+  server: 91.134.35.72
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -26,16 +51,94 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: Github FR 03 ATSRSD
-  type: vless
-  server: 45.80.215.8
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: Github FR 05 ATSRSD
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kuruish.org
-- name: Github FR 04 ATSRSD
+  servername: ''
+- name: Github FR 06 ATSRSD
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github FR 07 ATSRSD
+  type: vmess
+  server: 91.134.35.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github FR 08 ATSRSD
+  type: ss
+  server: leviko-fr4843.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: Github FR 09 ATSRSD
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: Github FR 10 ATSRSD
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: Github FR 11 ATSRSD
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: ios
+- name: Github FR 12 ATSRSD
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github FR 13 ATSRSD
   type: vmess
   server: 23.162.152.127
   port: 1270
@@ -46,21 +149,102 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: Github FR 05 ATSRSD
+- name: Github FR 14 ATSRSD
   type: ss
-  server: 167.17.64.27
+  server: 167.17.64.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github FR 06 ATSRSD
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Github FR 15 ATSRSD
+  type: vless
+  server: 45.80.215.8
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
-- name: Github FR 07 ATSRSD
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: Github FR 16 ATSRSD
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github FR 17 ATSRSD
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github FR 18 ATSRSD
+  type: ss
+  server: 23.162.152.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: Github FR 19 ATSRSD
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github FR 20 ATSRSD
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: Github FR 21 ATSRSD
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: Github FR 22 ATSRSD
+  type: vmess
+  server: 79.137.99.183
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github FR 23 ATSRSD
   type: vmess
   server: 46.105.222.153
   port: 1270
@@ -71,16 +255,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: Github FR 08 ATSRSD
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github FR 09 ATSRSD
+- name: Github FR 24 ATSRSD
   type: vmess
-  server: 172.99.189.239
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 46.105.222.156
+- name: Github FR 25 ATSRSD
+  type: vmess
+  server: 91.134.35.72
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -89,23 +277,56 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github FR 10 ATSRSD
-  type: ss
-  server: leviko-fr2471.shopingggg.ir
+- name: Github FR 26 ATSRSD
+  type: vmess
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github FR 27 ATSRSD
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
   port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
   udp: true
-- name: Github FR 11 ATSRSD
-  type: ss
-  server: 167.17.64.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github FR 12 ATSRSD
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: Github FR 28 ATSRSD
   type: vmess
-  server: 172.99.189.239
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github FR 29 ATSRSD
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github FR 30 ATSRSD
+  type: vmess
+  server: 46.105.222.155
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -114,7 +335,51 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github FR 13 ATSRSD
+- name: Github FR 31 ATSRSD
+  type: vless
+  server: 18.66.102.79
+  port: 443
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: d26jsyi4fnmfsf.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d26jsyi4fnmfsf.cloudfront.net
+- name: Github FR 32 ATSRSD
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+- name: Github FR 33 ATSRSD
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github FR 34 ATSRSD
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github FR 35 ATSRSD
   type: vmess
   server: 46.105.222.157
   port: 1270
@@ -125,34 +390,100 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github FR 14 ATSRSD
-  type: ss
-  server: 23.162.152.245
+- name: Github FR 36 ATSRSD
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
   port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
   udp: true
-- name: Github FR 15 ATSRSD
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: Github FR 37 ATSRSD
   type: ss
-  server: leviko-fr0994.shopingggg.ir
+  server: 167.17.64.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github FR 16 ATSRSD
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Github FR 38 ATSRSD
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: Github FR 17 ATSRSD
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github FR 39 ATSRSD
+  type: vmess
+  server: 162.19.82.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github FR 40 ATSRSD
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github FR 41 ATSRSD
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: Github FR 42 ATSRSD
+  type: vless
+  server: dgmhuqm87ko3p.cloudfront.net
+  port: 443
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dgmhuqm87ko3p.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
+- name: Github FR 43 ATSRSD
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
@@ -175,6 +506,32 @@ proxy-groups:
   - Github FR 15 ATSRSD
   - Github FR 16 ATSRSD
   - Github FR 17 ATSRSD
+  - Github FR 18 ATSRSD
+  - Github FR 19 ATSRSD
+  - Github FR 20 ATSRSD
+  - Github FR 21 ATSRSD
+  - Github FR 22 ATSRSD
+  - Github FR 23 ATSRSD
+  - Github FR 24 ATSRSD
+  - Github FR 25 ATSRSD
+  - Github FR 26 ATSRSD
+  - Github FR 27 ATSRSD
+  - Github FR 28 ATSRSD
+  - Github FR 29 ATSRSD
+  - Github FR 30 ATSRSD
+  - Github FR 31 ATSRSD
+  - Github FR 32 ATSRSD
+  - Github FR 33 ATSRSD
+  - Github FR 34 ATSRSD
+  - Github FR 35 ATSRSD
+  - Github FR 36 ATSRSD
+  - Github FR 37 ATSRSD
+  - Github FR 38 ATSRSD
+  - Github FR 39 ATSRSD
+  - Github FR 40 ATSRSD
+  - Github FR 41 ATSRSD
+  - Github FR 42 ATSRSD
+  - Github FR 43 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -197,5 +554,31 @@ proxy-groups:
   - Github FR 15 ATSRSD
   - Github FR 16 ATSRSD
   - Github FR 17 ATSRSD
+  - Github FR 18 ATSRSD
+  - Github FR 19 ATSRSD
+  - Github FR 20 ATSRSD
+  - Github FR 21 ATSRSD
+  - Github FR 22 ATSRSD
+  - Github FR 23 ATSRSD
+  - Github FR 24 ATSRSD
+  - Github FR 25 ATSRSD
+  - Github FR 26 ATSRSD
+  - Github FR 27 ATSRSD
+  - Github FR 28 ATSRSD
+  - Github FR 29 ATSRSD
+  - Github FR 30 ATSRSD
+  - Github FR 31 ATSRSD
+  - Github FR 32 ATSRSD
+  - Github FR 33 ATSRSD
+  - Github FR 34 ATSRSD
+  - Github FR 35 ATSRSD
+  - Github FR 36 ATSRSD
+  - Github FR 37 ATSRSD
+  - Github FR 38 ATSRSD
+  - Github FR 39 ATSRSD
+  - Github FR 40 ATSRSD
+  - Github FR 41 ATSRSD
+  - Github FR 42 ATSRSD
+  - Github FR 43 ATSRSD
 rules:
 - MATCH,PROXIES
