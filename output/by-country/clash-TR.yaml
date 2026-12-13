@@ -6,9 +6,19 @@ log-level: info
 proxies:
 - name: Github TR 01 ATSRSD
   type: vmess
-  server: 155.103.70.195
-  port: 26779
-  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
+  server: shieldheart.safezone.cv
+  port: 7030
+  uuid: Telegram_MojiVPN
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Github TR 02 ATSRSD
+  type: vmess
+  server: shieldheart.safezone.cv
+  port: 7030
+  uuid: Telegram_MojiVPN
   alterId: 0
   cipher: auto
   udp: true
@@ -20,11 +30,13 @@ proxy-groups:
   proxies:
   - AUTO
   - Github TR 01 ATSRSD
+  - Github TR 02 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - Github TR 01 ATSRSD
+  - Github TR 02 ATSRSD
 rules:
 - MATCH,PROXIES
