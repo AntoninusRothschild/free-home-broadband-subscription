@@ -4,21 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: Github TR 01 ATSRSD
+- name: Github CY 01 ATSRSD
   type: vmess
-  server: shieldheart.safezone.cv
-  port: 7030
-  uuid: Telegram_MojiVPN
+  server: riality-germany4-cc.gamelip.ir
+  port: 110
+  uuid: 4ee7fb31-f719-42ef-86c2-f482b701e53d
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-- name: Github TR 02 ATSRSD
+- name: Github CY 02 ATSRSD
   type: vmess
-  server: shieldheart.safezone.cv
-  port: 7030
-  uuid: Telegram_MojiVPN
+  server: riality-germany4-cc.gamelip.ir
+  port: 110
+  uuid: 4ee7fb31-f719-42ef-86c2-f482b701e53d
   alterId: 0
   cipher: auto
   udp: true
@@ -29,14 +29,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - Github TR 01 ATSRSD
-  - Github TR 02 ATSRSD
+  - Github CY 01 ATSRSD
+  - Github CY 02 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - Github TR 01 ATSRSD
-  - Github TR 02 ATSRSD
+  - Github CY 01 ATSRSD
+  - Github CY 02 ATSRSD
 rules:
 - MATCH,PROXIES
