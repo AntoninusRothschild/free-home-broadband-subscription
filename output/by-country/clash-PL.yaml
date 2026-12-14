@@ -33,18 +33,18 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: Github PL 04 ATSRSD
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.12
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: Github PL 05 ATSRSD
   type: vless
-  server: 144.31.171.12
+  server: 144.31.171.1
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
@@ -60,23 +60,14 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: Github PL 07 ATSRSD
   type: vless
-  server: 144.31.171.1
+  server: 144.31.171.20
   port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: Github PL 08 ATSRSD
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: Github PL 09 ATSRSD
   type: vless
   server: 45.92.143.22
   port: 443
@@ -101,7 +92,6 @@ proxy-groups:
   - Github PL 06 ATSRSD
   - Github PL 07 ATSRSD
   - Github PL 08 ATSRSD
-  - Github PL 09 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -115,6 +105,5 @@ proxy-groups:
   - Github PL 06 ATSRSD
   - Github PL 07 ATSRSD
   - Github PL 08 ATSRSD
-  - Github PL 09 ATSRSD
 rules:
 - MATCH,PROXIES
