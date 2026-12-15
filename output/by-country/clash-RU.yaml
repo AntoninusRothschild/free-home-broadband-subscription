@@ -5,47 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: Github RU 01 ATSRSD
-  type: vless
-  server: 168.113.137.79
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
-  network: ws
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: 168.113.137.79
 - name: Github RU 02 ATSRSD
   type: vless
-  server: ridge79.nookandladle.xyz
+  server: api.14887277.xyz
   port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
+  servername: bioton-trade.ru
   network: ws
   ws-opts:
-    path: /api/ridge/r79-nl
+    path: /session-ws
     headers:
-      Host: ridge79.nookandladle.xyz
-- name: Github RU 03 ATSRSD
-  type: vless
-  server: 146.185.242.74
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cedar74.tidecanvas.top
-  network: ws
-  ws-opts:
-    path: /api/wash/v74-de
-    headers:
-      Host: cedar74.tidecanvas.top
+      Host: fade.api.14887277.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,7 +32,6 @@ proxy-groups:
   - AUTO
   - Github RU 01 ATSRSD
   - Github RU 02 ATSRSD
-  - Github RU 03 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +39,5 @@ proxy-groups:
   proxies:
   - Github RU 01 ATSRSD
   - Github RU 02 ATSRSD
-  - Github RU 03 ATSRSD
 rules:
 - MATCH,PROXIES

@@ -4,29 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: Github EE 01 ATSRSD
+- name: Github HK 01 (家宽) ATSRSD
   type: vless
-  server: 79.182.72.1
+  server: 210.0.244.253
   port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-  servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: firefox
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - Github EE 01 ATSRSD
+  - Github HK 01 (家宽) ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - Github EE 01 ATSRSD
+  - Github HK 01 (家宽) ATSRSD
 rules:
 - MATCH,PROXIES

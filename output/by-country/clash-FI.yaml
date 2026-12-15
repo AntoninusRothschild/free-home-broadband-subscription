@@ -6,13 +6,37 @@ log-level: info
 proxies:
 - name: Github FI 01 ATSRSD
   type: vless
+  server: 164.5.225.125
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+- name: Github FI 02 ATSRSD
+  type: vless
+  server: 95.216.27.15
+  port: 2054
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+  servername: www.google.com
+  client-fingerprint: chrome
+- name: Github FI 03 ATSRSD
+  type: vless
   server: 65.109.182.74
   port: 8585
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
   tls: false
   skip-cert-verify: true
-- name: Github FI 02 ATSRSD
+- name: Github FI 04 ATSRSD
   type: ss
   server: 213.176.92.148
   port: 40647
@@ -26,6 +50,8 @@ proxy-groups:
   - AUTO
   - Github FI 01 ATSRSD
   - Github FI 02 ATSRSD
+  - Github FI 03 ATSRSD
+  - Github FI 04 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -33,5 +59,7 @@ proxy-groups:
   proxies:
   - Github FI 01 ATSRSD
   - Github FI 02 ATSRSD
+  - Github FI 03 ATSRSD
+  - Github FI 04 ATSRSD
 rules:
 - MATCH,PROXIES
