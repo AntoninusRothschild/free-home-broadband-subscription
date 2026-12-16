@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "Github NP 01 ATSRSD",
+        "Github NP 02 ATSRSD",
+        "Github NP 03 ATSRSD",
+        "Github NP 04 ATSRSD",
+        "Github NP 05 ATSRSD",
+        "Github NP 06 ATSRSD",
+        "Github NP 07 ATSRSD",
+        "Github NP 08 ATSRSD"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "Github NP 01 ATSRSD",
+        "Github NP 02 ATSRSD",
+        "Github NP 03 ATSRSD",
+        "Github NP 04 ATSRSD",
+        "Github NP 05 ATSRSD",
+        "Github NP 06 ATSRSD",
+        "Github NP 07 ATSRSD",
+        "Github NP 08 ATSRSD"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
