@@ -27,13 +27,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: Github VN 04 ATSRSD
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -42,7 +35,6 @@ proxy-groups:
   - Github VN 01 ATSRSD
   - Github VN 02 ATSRSD
   - Github VN 03 ATSRSD
-  - Github VN 04 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -51,6 +43,5 @@ proxy-groups:
   - Github VN 01 ATSRSD
   - Github VN 02 ATSRSD
   - Github VN 03 ATSRSD
-  - Github VN 04 ATSRSD
 rules:
 - MATCH,PROXIES
