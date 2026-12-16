@@ -13,14 +13,14 @@ proxies:
   udp: true
 - name: Github IT 02 ATSRSD
   type: ss
-  server: 202.50.253.99
-  port: 19999
+  server: 202.50.253.45
+  port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github IT 03 ATSRSD
   type: ss
-  server: 202.50.253.63
+  server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -34,57 +34,57 @@ proxies:
   udp: true
 - name: Github IT 05 ATSRSD
   type: ss
-  server: 202.50.253.72
+  server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github IT 06 ATSRSD
   type: ss
-  server: 202.50.253.36
+  server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github IT 07 ATSRSD
   type: ss
-  server: 185.164.175.81
+  server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github IT 08 ATSRSD
   type: ss
-  server: 202.50.253.90
+  server: 202.50.253.119
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github IT 09 ATSRSD
   type: ss
-  server: 202.50.253.27
+  server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github IT 10 ATSRSD
   type: ss
-  server: 202.50.253.119
+  server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github IT 11 ATSRSD
   type: ss
-  server: 202.50.253.54
+  server: 185.164.175.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github IT 12 ATSRSD
   type: ss
-  server: 202.50.253.45
-  port: 19999
+  server: 202.50.253.27
+  port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
@@ -97,8 +97,29 @@ proxies:
   udp: true
 - name: Github IT 14 ATSRSD
   type: ss
-  server: 202.50.253.45
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github IT 15 ATSRSD
+  type: ss
+  server: 202.50.253.27
   port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github IT 16 ATSRSD
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github IT 17 ATSRSD
+  type: ss
+  server: 202.50.253.36
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
@@ -121,6 +142,9 @@ proxy-groups:
   - Github IT 12 ATSRSD
   - Github IT 13 ATSRSD
   - Github IT 14 ATSRSD
+  - Github IT 15 ATSRSD
+  - Github IT 16 ATSRSD
+  - Github IT 17 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -140,5 +164,8 @@ proxy-groups:
   - Github IT 12 ATSRSD
   - Github IT 13 ATSRSD
   - Github IT 14 ATSRSD
+  - Github IT 15 ATSRSD
+  - Github IT 16 ATSRSD
+  - Github IT 17 ATSRSD
 rules:
 - MATCH,PROXIES
