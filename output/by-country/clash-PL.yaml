@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: Github PL 01 ATSRSD
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.12
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: Github PL 02 ATSRSD
   type: vless
-  server: 144.31.171.1
+  server: 144.31.171.20
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
@@ -42,52 +42,14 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: Github PL 05 ATSRSD
   type: vless
-  server: 144.31.171.1
+  server: 144.31.171.12
   port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: Github PL 06 ATSRSD
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: Github PL 07 ATSRSD
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.8
-- name: Github PL 08 ATSRSD
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: Github PL 09 ATSRSD
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: Github PL 10 ATSRSD
   type: vless
   server: 144.31.171.20
   port: 443
@@ -96,19 +58,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: Github PL 11 ATSRSD
+- name: Github PL 07 ATSRSD
   type: vless
-  server: 0dbe20t.pl9.pellwick.top
+  server: 144.31.171.1
   port: 443
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
-  servername: 0dbe20t.pl9.pellwick.top
-  client-fingerprint: firefox
-- name: Github PL 12 ATSRSD
+  servername: pl2.omgcloud.ru
+- name: Github PL 08 ATSRSD
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: Github PL 09 ATSRSD
   type: vless
   server: 144.31.171.12
   port: 443
@@ -117,7 +85,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: Github PL 13 ATSRSD
+- name: Github PL 10 ATSRSD
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: Github PL 11 ATSRSD
   type: vmess
   server: 178.95.224.6
   port: 11371
@@ -144,8 +121,6 @@ proxy-groups:
   - Github PL 09 ATSRSD
   - Github PL 10 ATSRSD
   - Github PL 11 ATSRSD
-  - Github PL 12 ATSRSD
-  - Github PL 13 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -162,7 +137,5 @@ proxy-groups:
   - Github PL 09 ATSRSD
   - Github PL 10 ATSRSD
   - Github PL 11 ATSRSD
-  - Github PL 12 ATSRSD
-  - Github PL 13 ATSRSD
 rules:
 - MATCH,PROXIES

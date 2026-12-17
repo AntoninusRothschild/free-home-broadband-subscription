@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "Github BD 01 ATSRSD",
+        "Github BD 02 ATSRSD",
+        "Github BD 03 ATSRSD",
+        "Github BD 04 ATSRSD",
+        "Github BD 05 ATSRSD",
+        "Github BD 06 ATSRSD",
+        "Github BD 07 ATSRSD",
+        "Github BD 08 ATSRSD",
+        "Github BD 09 ATSRSD"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "Github BD 01 ATSRSD",
+        "Github BD 02 ATSRSD",
+        "Github BD 03 ATSRSD",
+        "Github BD 04 ATSRSD",
+        "Github BD 05 ATSRSD",
+        "Github BD 06 ATSRSD",
+        "Github BD 07 ATSRSD",
+        "Github BD 08 ATSRSD",
+        "Github BD 09 ATSRSD"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

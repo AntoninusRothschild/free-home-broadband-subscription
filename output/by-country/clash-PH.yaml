@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: Github PH 02 ATSRSD
   type: vmess
   server: 217.119.143.10
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: Github PH 05 ATSRSD
   type: vmess
   server: 217.119.143.10
@@ -91,7 +91,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: Github PH 09 ATSRSD
   type: vmess
   server: 217.119.143.10
