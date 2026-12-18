@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: Github ID 02 ATSRSD
   type: vmess
   server: 87.229.48.6
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: Github ID 06 ATSRSD
   type: vmess
   server: 87.229.48.6
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: Github ID 07 ATSRSD
   type: vmess
   server: 87.229.48.6
@@ -80,7 +80,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: Github ID 08 ATSRSD
   type: vmess
   server: 87.229.48.6
@@ -113,19 +113,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Github ID 11 ATSRSD
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: Github ID 12 ATSRSD
+- name: Github ID 11 ATSRSD
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -152,7 +141,6 @@ proxy-groups:
   - Github ID 09 ATSRSD
   - Github ID 10 ATSRSD
   - Github ID 11 ATSRSD
-  - Github ID 12 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -169,6 +157,5 @@ proxy-groups:
   - Github ID 09 ATSRSD
   - Github ID 10 ATSRSD
   - Github ID 11 ATSRSD
-  - Github ID 12 ATSRSD
 rules:
 - MATCH,PROXIES
