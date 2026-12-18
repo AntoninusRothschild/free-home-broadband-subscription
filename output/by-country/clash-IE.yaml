@@ -12,13 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github IE 02 ATSRSD
-  type: ss
-  server: 168.63.59.158
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: EBR89GTXOv0eyVUx
-  udp: true
-- name: Github IE 03 ATSRSD
   type: vmess
   server: 151.245.149.15
   port: 11371
@@ -29,13 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.245.149.15
-- name: Github IE 04 ATSRSD
-  type: ss
-  server: 168.63.59.158
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: EBR89GTXOv0eyVUx
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,8 +29,6 @@ proxy-groups:
   - AUTO
   - Github IE 01 ATSRSD
   - Github IE 02 ATSRSD
-  - Github IE 03 ATSRSD
-  - Github IE 04 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -52,7 +36,5 @@ proxy-groups:
   proxies:
   - Github IE 01 ATSRSD
   - Github IE 02 ATSRSD
-  - Github IE 03 ATSRSD
-  - Github IE 04 ATSRSD
 rules:
 - MATCH,PROXIES
