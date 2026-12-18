@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: Github LV 01 ATSRSD
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -26,6 +26,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: Github LV 03 ATSRSD
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +44,7 @@ proxy-groups:
   - AUTO
   - Github LV 01 ATSRSD
   - Github LV 02 ATSRSD
+  - Github LV 03 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +52,6 @@ proxy-groups:
   proxies:
   - Github LV 01 ATSRSD
   - Github LV 02 ATSRSD
+  - Github LV 03 ATSRSD
 rules:
 - MATCH,PROXIES
