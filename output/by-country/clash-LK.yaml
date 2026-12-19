@@ -16,18 +16,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: Github LK 02 ATSRSD
-  type: vless
-  server: 104.26.12.54
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
+  servername: ''
 - name: Github LK 03 ATSRSD
   type: vmess
   server: 158.173.246.98
@@ -87,56 +85,6 @@ proxies:
   servername: ''
 - name: Github LK 08 ATSRSD
   type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 09 ATSRSD
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github LK 10 ATSRSD
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 11 ATSRSD
-  type: vless
-  server: 104.18.20.69
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: Github LK 12 ATSRSD
-  type: vless
   server: 104.24.196.20
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
@@ -148,7 +96,20 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: Github LK 13 ATSRSD
+- name: Github LK 09 ATSRSD
+  type: vless
+  server: 172.67.75.172
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 10 ATSRSD
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -159,7 +120,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github LK 14 ATSRSD
+- name: Github LK 11 ATSRSD
+  type: vless
+  server: 104.26.12.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: Github LK 12 ATSRSD
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -187,8 +161,6 @@ proxy-groups:
   - Github LK 10 ATSRSD
   - Github LK 11 ATSRSD
   - Github LK 12 ATSRSD
-  - Github LK 13 ATSRSD
-  - Github LK 14 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -206,7 +178,5 @@ proxy-groups:
   - Github LK 10 ATSRSD
   - Github LK 11 ATSRSD
   - Github LK 12 ATSRSD
-  - Github LK 13 ATSRSD
-  - Github LK 14 ATSRSD
 rules:
 - MATCH,PROXIES
