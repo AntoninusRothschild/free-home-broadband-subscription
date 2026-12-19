@@ -5,17 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: Github LV 01 ATSRSD
-  type: vless
-  server: e842det.lv1.hopnode.icu
-  port: 443
-  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
-  servername: e842det.lv1.hopnode.icu
-  client-fingerprint: chrome
+  servername: None
 - name: Github LV 02 ATSRSD
   type: vmess
   server: 87.82.206.6
@@ -28,27 +27,29 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: Github LV 03 ATSRSD
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 82.41.162.98
+  port: 443
+  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  reality-opts:
+    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
+  servername: e842det.lv1.hopnode.icu
+  client-fingerprint: chrome
 - name: Github LV 04 ATSRSD
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: e842det.lv1.hopnode.icu
+  port: 443
+  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  reality-opts:
+    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
+  servername: e842det.lv1.hopnode.icu
+  client-fingerprint: chrome
 - name: Github LV 05 ATSRSD
   type: vless
   server: 82.24.145.222
@@ -62,17 +63,16 @@ proxies:
   servername: e842det.lv1.hopnode.icu
   client-fingerprint: firefox
 - name: Github LV 06 ATSRSD
-  type: vless
-  server: 82.41.162.98
-  port: 443
-  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
-  servername: e842det.lv1.hopnode.icu
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
 - name: Github LV 07 ATSRSD
   type: vmess
   server: 87.82.206.15
@@ -83,7 +83,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
