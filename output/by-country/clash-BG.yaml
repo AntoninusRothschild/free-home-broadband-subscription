@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: Github BG 01 ATSRSD
-  type: ss
-  server: 82.22.99.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github BG 02 ATSRSD
-  type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github BG 03 ATSRSD
   type: vmess
   server: 82.22.99.15
   port: 11371
@@ -33,17 +15,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.22.99.15
-- name: Github BG 04 ATSRSD
-  type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: Github BG 02 ATSRSD
+  type: ss
+  server: 82.22.99.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,8 +29,6 @@ proxy-groups:
   - AUTO
   - Github BG 01 ATSRSD
   - Github BG 02 ATSRSD
-  - Github BG 03 ATSRSD
-  - Github BG 04 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -60,7 +36,5 @@ proxy-groups:
   proxies:
   - Github BG 01 ATSRSD
   - Github BG 02 ATSRSD
-  - Github BG 03 ATSRSD
-  - Github BG 04 ATSRSD
 rules:
 - MATCH,PROXIES
