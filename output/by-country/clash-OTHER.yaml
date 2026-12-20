@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: Github OTHER 01 ATSRSD
   type: vless
-  server: rangers-lawyer-intend-journalist.trycloudflare.com
+  server: 104.16.231.132
   port: 443
   uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
   udp: true
@@ -20,18 +20,18 @@ proxies:
       Host: rangers-lawyer-intend-journalist.trycloudflare.com
 - name: Github OTHER 02 ATSRSD
   type: vless
-  server: 172.66.44.42
+  server: 104.21.84.217
   port: 443
-  uuid: d394eddd-cbc3-4576-8f75-b40bde92d08e
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: guduz-tmvr.fggf2026.workers.dev
+  servername: ws.holograms.media
   network: ws
   ws-opts:
-    path: /stream/DEVCOP/b40bde92d08e/loc-0?ed=2048
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: guduz-tmvr.fggf2026.workers.dev
+      Host: ws.holograms.media
 proxy-groups:
 - name: PROXIES
   type: select
