@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: Github NP 01 ATSRSD
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: Github NP 02 ATSRSD
   type: vmess
   server: 147.136.86.6
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: Github NP 03 ATSRSD
   type: vmess
   server: 147.136.86.6
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: Github NP 04 ATSRSD
   type: vmess
   server: 147.136.86.8
@@ -50,8 +50,8 @@ proxies:
   servername: None
 - name: Github NP 05 ATSRSD
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -70,61 +70,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github NP 07 ATSRSD
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github NP 08 ATSRSD
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Github NP 09 ATSRSD
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github NP 10 ATSRSD
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Github NP 11 ATSRSD
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -136,11 +81,6 @@ proxy-groups:
   - Github NP 04 ATSRSD
   - Github NP 05 ATSRSD
   - Github NP 06 ATSRSD
-  - Github NP 07 ATSRSD
-  - Github NP 08 ATSRSD
-  - Github NP 09 ATSRSD
-  - Github NP 10 ATSRSD
-  - Github NP 11 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -152,10 +92,5 @@ proxy-groups:
   - Github NP 04 ATSRSD
   - Github NP 05 ATSRSD
   - Github NP 06 ATSRSD
-  - Github NP 07 ATSRSD
-  - Github NP 08 ATSRSD
-  - Github NP 09 ATSRSD
-  - Github NP 10 ATSRSD
-  - Github NP 11 ATSRSD
 rules:
 - MATCH,PROXIES

@@ -6,19 +6,12 @@ log-level: info
 proxies:
 - name: Github IL 01 ATSRSD
   type: ss
-  server: 79.176.255.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github IL 02 ATSRSD
-  type: ss
   server: 79.176.255.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github IL 03 ATSRSD
+- name: Github IL 02 ATSRSD
   type: vmess
   server: 79.176.255.15
   port: 11371
@@ -29,6 +22,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 79.176.255.15
+- name: Github IL 03 ATSRSD
+  type: ss
+  server: 79.176.255.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
