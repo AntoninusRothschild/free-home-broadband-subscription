@@ -17,24 +17,6 @@ proxies:
   servername: ''
 - name: Github SK 02 ATSRSD
   type: vmess
-  server: 178.83.150.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github SK 03 ATSRSD
-  type: ss
-  server: 217.79.119.67
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github SK 04 ATSRSD
-  type: vmess
   server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -44,6 +26,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: Github SK 03 ATSRSD
+  type: ss
+  server: 217.79.119.67
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github SK 04 ATSRSD
+  type: vmess
+  server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: Github SK 05 ATSRSD
   type: vmess
   server: 178.83.150.6

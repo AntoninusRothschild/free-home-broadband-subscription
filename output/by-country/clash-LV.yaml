@@ -16,6 +16,50 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: Github LV 02 ATSRSD
+  type: vmess
+  server: 87.82.206.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github LV 03 ATSRSD
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github LV 04 ATSRSD
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github LV 05 ATSRSD
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github LV 06 ATSRSD
   type: vless
   server: 45.38.143.210
   port: 30584
@@ -27,17 +71,6 @@ proxies:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
   servername: m.vk.com
   client-fingerprint: chrome
-- name: Github LV 03 ATSRSD
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,6 +79,9 @@ proxy-groups:
   - Github LV 01 ATSRSD
   - Github LV 02 ATSRSD
   - Github LV 03 ATSRSD
+  - Github LV 04 ATSRSD
+  - Github LV 05 ATSRSD
+  - Github LV 06 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,5 +90,8 @@ proxy-groups:
   - Github LV 01 ATSRSD
   - Github LV 02 ATSRSD
   - Github LV 03 ATSRSD
+  - Github LV 04 ATSRSD
+  - Github LV 05 ATSRSD
+  - Github LV 06 ATSRSD
 rules:
 - MATCH,PROXIES
