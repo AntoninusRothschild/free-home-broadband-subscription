@@ -5,19 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: Github EE 01 ATSRSD
-  type: vmess
-  server: 158.173.197.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.197.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: Github EE 02 ATSRSD
   type: vmess
-  server: 158.173.197.6
+  server: 158.173.197.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -33,6 +29,42 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: Github EE 04 ATSRSD
+  type: ss
+  server: 5.253.176.70
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github EE 05 ATSRSD
+  type: vmess
+  server: 158.173.197.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github EE 06 ATSRSD
+  type: ss
+  server: leviko-ee6815.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github EE 07 ATSRSD
+  type: vmess
+  server: 158.173.197.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +73,10 @@ proxy-groups:
   - Github EE 01 ATSRSD
   - Github EE 02 ATSRSD
   - Github EE 03 ATSRSD
+  - Github EE 04 ATSRSD
+  - Github EE 05 ATSRSD
+  - Github EE 06 ATSRSD
+  - Github EE 07 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +85,9 @@ proxy-groups:
   - Github EE 01 ATSRSD
   - Github EE 02 ATSRSD
   - Github EE 03 ATSRSD
+  - Github EE 04 ATSRSD
+  - Github EE 05 ATSRSD
+  - Github EE 06 ATSRSD
+  - Github EE 07 ATSRSD
 rules:
 - MATCH,PROXIES
