@@ -25,6 +25,13 @@ proxies:
     headers:
       Host: uae.unixzone.us
 - name: Github AE 03 ATSRSD
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github AE 04 ATSRSD
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -37,13 +44,6 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: Github AE 04 ATSRSD
-  type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
