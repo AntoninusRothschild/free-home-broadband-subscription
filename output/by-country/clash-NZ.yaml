@@ -11,17 +11,52 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: Github NZ 02 ATSRSD
+  type: ss
+  server: 151.241.36.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github NZ 03 ATSRSD
+  type: vmess
+  server: 151.241.36.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.241.36.15
+- name: Github NZ 04 ATSRSD
+  type: vmess
+  server: 62.93.164.113
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - Github NZ 01 ATSRSD
+  - Github NZ 02 ATSRSD
+  - Github NZ 03 ATSRSD
+  - Github NZ 04 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - Github NZ 01 ATSRSD
+  - Github NZ 02 ATSRSD
+  - Github NZ 03 ATSRSD
+  - Github NZ 04 ATSRSD
 rules:
 - MATCH,PROXIES
