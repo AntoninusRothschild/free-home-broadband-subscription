@@ -4,14 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: Github VN 01 (家宽) ATSRSD
-  type: ss
-  server: 171.244.3.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github US 02 (家宽) ATSRSD
+- name: Github US 01 (家宽) ATSRSD
   type: vless
   server: 2.27.243.120
   port: 443
@@ -20,28 +13,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: Github VN 03 (家宽) ATSRSD
-  type: ss
-  server: 171.244.3.2
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - Github VN 01 (家宽) ATSRSD
-  - Github US 02 (家宽) ATSRSD
-  - Github VN 03 (家宽) ATSRSD
+  - Github US 01 (家宽) ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - Github VN 01 (家宽) ATSRSD
-  - Github US 02 (家宽) ATSRSD
-  - Github VN 03 (家宽) ATSRSD
+  - Github US 01 (家宽) ATSRSD
 rules:
 - MATCH,PROXIES
