@@ -6,59 +6,29 @@ log-level: info
 proxies:
 - name: Github SE 01 ATSRSD
   type: ss
-  server: 151.247.88.63
+  server: 151.247.88.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github SE 02 ATSRSD
-  type: vmess
-  server: 62.93.166.180
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: Github SE 03 ATSRSD
-  type: vmess
-  server: 45.159.13.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 46.246.98.155
+  port: 44013
+  cipher: chacha20-ietf-poly1305
+  password: C18xZzLLidINcA02DYVMgH
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.159.13.15
 - name: Github SE 04 ATSRSD
   type: vmess
-  server: 151.247.88.87
+  server: 151.247.88.24
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github SE 05 ATSRSD
-  type: vmess
-  server: 151.247.88.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github SE 06 ATSRSD
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -66,43 +36,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: Github SE 07 ATSRSD
+- name: Github SE 05 ATSRSD
   type: ss
-  server: 151.247.88.9
+  server: 151.247.88.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github SE 08 ATSRSD
-  type: vmess
-  server: 151.247.88.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github SE 09 ATSRSD
-  type: vmess
-  server: 45.159.13.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github SE 10 ATSRSD
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github SE 11 ATSRSD
+- name: Github SE 06 ATSRSD
   type: vmess
   server: 151.247.88.53
   port: 1270
@@ -113,9 +54,44 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: Github SE 12 ATSRSD
+- name: Github SE 07 ATSRSD
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github SE 08 ATSRSD
+  type: vless
+  server: 56.228.123.231
+  port: 443
+  uuid: ad3db5b6-8a0d-40f1-a5de-ccabc4673fec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws56-010d.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=kfakbac0oj2hswg6rnqde5rddvgkfpi2oc0nl8jln1lmb1g5yff3za28v0y1ht0c
+    headers:
+      Host: aws56-010d.ir-learn.com
+- name: Github SE 09 ATSRSD
+  type: vless
+  server: aws20-a6b4.ir-learn.com
+  port: 443
+  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws20-a6b4.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
+    headers:
+      Host: aws20-a6b4.ir-learn.com
+- name: Github SE 10 ATSRSD
   type: vmess
-  server: 151.247.88.6
+  server: 151.247.88.87
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -123,8 +99,66 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: Github SE 11 ATSRSD
+  type: ss
+  server: 151.247.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github SE 12 ATSRSD
+  type: vmess
+  server: 62.93.166.180
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: Github SE 13 ATSRSD
+  type: vmess
+  server: 138.199.55.236
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github SE 14 ATSRSD
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github SE 15 ATSRSD
+  type: vmess
+  server: 151.247.88.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.15
+- name: Github SE 16 ATSRSD
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github SE 17 ATSRSD
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -135,7 +169,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: Github SE 14 ATSRSD
+- name: Github SE 18 ATSRSD
+  type: vmess
+  server: 62.93.166.148
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github SE 19 ATSRSD
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github SE 20 ATSRSD
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github SE 21 ATSRSD
   type: vless
   server: 104.21.84.217
   port: 443
@@ -149,100 +216,28 @@ proxies:
     path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: ws.holograms.media
-- name: Github SE 15 ATSRSD
-  type: ss
-  server: 45.159.13.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github SE 16 ATSRSD
-  type: vmess
-  server: 62.93.166.148
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github SE 17 ATSRSD
-  type: vmess
-  server: 45.159.13.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.159.13.15
-- name: Github SE 18 ATSRSD
-  type: vmess
-  server: 151.247.88.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github SE 19 ATSRSD
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Github SE 20 ATSRSD
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github SE 21 ATSRSD
-  type: ss
-  server: 151.247.88.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: Github SE 22 ATSRSD
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 45.159.13.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: Github SE 23 ATSRSD
   type: vmess
-  server: 151.247.88.44
-  port: 1270
+  server: 151.247.88.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Github SE 24 ATSRSD
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 151.247.88.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -271,7 +266,6 @@ proxy-groups:
   - Github SE 21 ATSRSD
   - Github SE 22 ATSRSD
   - Github SE 23 ATSRSD
-  - Github SE 24 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -300,6 +294,5 @@ proxy-groups:
   - Github SE 21 ATSRSD
   - Github SE 22 ATSRSD
   - Github SE 23 ATSRSD
-  - Github SE 24 ATSRSD
 rules:
 - MATCH,PROXIES
