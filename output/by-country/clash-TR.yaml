@@ -13,15 +13,15 @@ proxies:
   udp: true
 - name: Github TR 02 ATSRSD
   type: vmess
-  server: 168.222.66.17
-  port: 1270
+  server: 168.222.66.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 168.222.66.15
 - name: Github TR 03 ATSRSD
   type: vmess
   server: 153.52.92.229
@@ -38,6 +38,20 @@ proxies:
     headers:
       Host: SwagMeli
 - name: Github TR 04 ATSRSD
+  type: vless
+  server: 162.159.249.219
+  port: 443
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: shazam.wbciran.com
+  network: ws
+  ws-opts:
+    path: /trn7TJz
+    headers:
+      Host: shazam.wbciran.com
+- name: Github TR 05 ATSRSD
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -48,21 +62,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github TR 05 ATSRSD
-  type: vmess
-  server: 168.222.66.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: Github TR 06 ATSRSD
   type: vmess
-  server: 168.222.66.15
-  port: 11371
+  server: 168.222.66.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -80,8 +83,45 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 168.222.66.15
+  servername: ''
 - name: Github TR 08 ATSRSD
+  type: vmess
+  server: TR.SwagVip.sbs
+  port: 11652
+  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: SwagMeli
+    headers:
+      Host: SwagMeli
+- name: Github TR 09 ATSRSD
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github TR 10 ATSRSD
+  type: vmess
+  server: 168.222.66.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github TR 11 ATSRSD
   type: vmess
   server: 168.222.66.15
   port: 11371
@@ -105,6 +145,9 @@ proxy-groups:
   - Github TR 06 ATSRSD
   - Github TR 07 ATSRSD
   - Github TR 08 ATSRSD
+  - Github TR 09 ATSRSD
+  - Github TR 10 ATSRSD
+  - Github TR 11 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -118,5 +161,8 @@ proxy-groups:
   - Github TR 06 ATSRSD
   - Github TR 07 ATSRSD
   - Github TR 08 ATSRSD
+  - Github TR 09 ATSRSD
+  - Github TR 10 ATSRSD
+  - Github TR 11 ATSRSD
 rules:
 - MATCH,PROXIES

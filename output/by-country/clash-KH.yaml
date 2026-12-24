@@ -12,13 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: Github KH 02 ATSRSD
-  type: ss
-  server: 164.37.216.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github KH 03 ATSRSD
   type: vmess
   server: 164.37.216.17
   port: 1270
@@ -29,6 +22,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: Github KH 03 ATSRSD
+  type: ss
+  server: 164.37.216.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: Github KH 04 ATSRSD
   type: vmess
   server: 164.37.216.17
@@ -41,16 +41,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: Github KH 05 ATSRSD
-  type: vmess
-  server: 164.37.216.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 164.37.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: Github KH 06 ATSRSD
   type: vmess
   server: 164.37.216.17
@@ -61,7 +57,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
