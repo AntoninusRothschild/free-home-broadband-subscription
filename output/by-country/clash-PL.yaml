@@ -13,8 +13,8 @@ proxies:
   udp: true
 - name: Github PL 02 ATSRSD
   type: vmess
-  server: 178.95.224.8
-  port: 1270
+  server: 178.95.224.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -29,39 +29,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github PL 04 ATSRSD
-  type: vmess
-  server: 84.20.4.84
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github PL 05 ATSRSD
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: Github PL 06 ATSRSD
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,9 +37,6 @@ proxy-groups:
   - Github PL 01 ATSRSD
   - Github PL 02 ATSRSD
   - Github PL 03 ATSRSD
-  - Github PL 04 ATSRSD
-  - Github PL 05 ATSRSD
-  - Github PL 06 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -81,8 +45,5 @@ proxy-groups:
   - Github PL 01 ATSRSD
   - Github PL 02 ATSRSD
   - Github PL 03 ATSRSD
-  - Github PL 04 ATSRSD
-  - Github PL 05 ATSRSD
-  - Github PL 06 ATSRSD
 rules:
 - MATCH,PROXIES
