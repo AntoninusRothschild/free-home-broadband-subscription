@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: Github PH 02 ATSRSD
   type: vmess
   server: 217.119.143.10
@@ -25,8 +25,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: Github PH 03 ATSRSD
+  type: ss
+  server: 217.119.143.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github PH 04 ATSRSD
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -36,8 +43,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Github PH 04 ATSRSD
+  servername: ''
+- name: Github PH 05 ATSRSD
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -48,7 +55,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github PH 05 ATSRSD
+- name: Github PH 06 ATSRSD
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -59,21 +66,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: Github PH 06 ATSRSD
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: Github PH 07 ATSRSD
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -91,8 +87,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 217.119.143.8
 - name: Github PH 09 ATSRSD
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github PH 10 ATSRSD
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -102,15 +109,41 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: Github PH 10 ATSRSD
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: xmfhlpy.com
 - name: Github PH 11 ATSRSD
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.119.143.10
+- name: Github PH 12 ATSRSD
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github PH 13 ATSRSD
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github PH 14 ATSRSD
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -121,43 +154,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: Github PH 12 ATSRSD
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Github PH 13 ATSRSD
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Github PH 14 ATSRSD
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: Github PH 15 ATSRSD
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -165,6 +165,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: Github PH 16 ATSRSD
+  type: ss
+  server: 217.119.143.11
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -185,6 +192,7 @@ proxy-groups:
   - Github PH 13 ATSRSD
   - Github PH 14 ATSRSD
   - Github PH 15 ATSRSD
+  - Github PH 16 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -205,5 +213,6 @@ proxy-groups:
   - Github PH 13 ATSRSD
   - Github PH 14 ATSRSD
   - Github PH 15 ATSRSD
+  - Github PH 16 ATSRSD
 rules:
 - MATCH,PROXIES
