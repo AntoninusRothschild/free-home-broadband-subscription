@@ -13,18 +13,6 @@ proxies:
   udp: true
 - name: Github VN 02 ATSRSD
   type: vless
-  server: 103.163.24.22
-  port: 56026
-  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: Github VN 03 ATSRSD
-  type: vless
   server: 150.95.109.109
   port: 2086
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
@@ -38,7 +26,6 @@ proxy-groups:
   - AUTO
   - Github VN 01 ATSRSD
   - Github VN 02 ATSRSD
-  - Github VN 03 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,6 +33,5 @@ proxy-groups:
   proxies:
   - Github VN 01 ATSRSD
   - Github VN 02 ATSRSD
-  - Github VN 03 ATSRSD
 rules:
 - MATCH,PROXIES

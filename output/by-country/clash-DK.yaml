@@ -14,18 +14,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 31.77.118.17
+  servername: ''
 - name: Github DK 02 ATSRSD
   type: vmess
-  server: 31.77.118.6
-  port: 11371
+  server: 31.77.118.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 31.77.118.6
+  servername: 31.77.118.17
 - name: Github DK 03 ATSRSD
   type: vmess
   server: 31.77.118.6
@@ -38,6 +38,17 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: Github DK 04 ATSRSD
+  type: vmess
+  server: 31.77.118.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 31.77.118.6
+- name: Github DK 05 ATSRSD
   type: vmess
   server: 149.88.109.2
   port: 1270
@@ -57,6 +68,7 @@ proxy-groups:
   - Github DK 02 ATSRSD
   - Github DK 03 ATSRSD
   - Github DK 04 ATSRSD
+  - Github DK 05 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +78,6 @@ proxy-groups:
   - Github DK 02 ATSRSD
   - Github DK 03 ATSRSD
   - Github DK 04 ATSRSD
+  - Github DK 05 ATSRSD
 rules:
 - MATCH,PROXIES
