@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: Github BE 01 ATSRSD
   type: vmess
-  server: 82.152.192.38
-  port: 1270
+  server: 82.152.192.21
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.152.192.21
 - name: Github BE 02 ATSRSD
   type: vmess
-  server: 188.191.111.56
+  server: 82.152.192.64
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,30 +25,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.152.192.64
 - name: Github BE 03 ATSRSD
-  type: vmess
-  server: 188.191.111.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
 - name: Github BE 04 ATSRSD
-  type: vmess
-  server: 188.191.111.26
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: Github BE 05 ATSRSD
   type: vmess
   server: 82.152.192.209
   port: 1270
@@ -59,9 +44,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.209
+- name: Github BE 05 ATSRSD
+  type: vmess
+  server: 188.191.111.26
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: Github BE 06 ATSRSD
   type: vmess
-  server: 82.152.192.233
+  server: 82.152.192.118
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,14 +65,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.233
+  servername: 82.152.192.118
 - name: Github BE 07 ATSRSD
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 82.152.192.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: Github BE 08 ATSRSD
   type: vmess
   server: 82.152.192.94
@@ -90,17 +90,6 @@ proxies:
   servername: 82.152.192.94
 - name: Github BE 09 ATSRSD
   type: vmess
-  server: 188.191.111.36
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github BE 10 ATSRSD
-  type: vmess
   server: 188.191.111.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -110,20 +99,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 188.191.111.8
-- name: Github BE 11 ATSRSD
+- name: Github BE 10 ATSRSD
   type: vmess
-  server: 82.152.192.64
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.64
-- name: Github BE 12 ATSRSD
-  type: vmess
-  server: 82.152.192.161
+  server: 82.152.192.233
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -131,7 +109,29 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.161
+  servername: 82.152.192.233
+- name: Github BE 11 ATSRSD
+  type: vmess
+  server: 188.191.111.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
+- name: Github BE 12 ATSRSD
+  type: vmess
+  server: 82.152.192.223
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: Github BE 13 ATSRSD
   type: vmess
   server: 82.152.192.110
@@ -145,7 +145,7 @@ proxies:
   servername: 82.152.192.110
 - name: Github BE 14 ATSRSD
   type: vmess
-  server: 82.152.192.223
+  server: 188.191.111.56
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -156,18 +156,7 @@ proxies:
   servername: ''
 - name: Github BE 15 ATSRSD
   type: vmess
-  server: 82.152.192.21
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.21
-- name: Github BE 16 ATSRSD
-  type: vmess
-  server: 82.152.192.118
+  server: 82.152.192.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -175,7 +164,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.118
+  servername: 82.152.192.225
+- name: Github BE 16 ATSRSD
+  type: vmess
+  server: 188.191.111.36
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: Github BE 17 ATSRSD
   type: vmess
   server: 82.152.192.79
@@ -189,7 +189,7 @@ proxies:
   servername: 82.152.192.79
 - name: Github BE 18 ATSRSD
   type: vmess
-  server: 82.152.192.225
+  server: 82.152.192.161
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -197,7 +197,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.225
+  servername: 82.152.192.161
 proxy-groups:
 - name: PROXIES
   type: select

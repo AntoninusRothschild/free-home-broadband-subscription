@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: Github TJ 01 ATSRSD
   type: vmess
+  server: 186.241.190.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github TJ 02 ATSRSD
+  type: vmess
   server: 186.241.190.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github TJ 02 ATSRSD
+- name: Github TJ 03 ATSRSD
   type: vmess
   server: 186.241.190.17
   port: 1270
@@ -26,20 +37,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 186.241.190.17
-- name: Github TJ 03 ATSRSD
-  type: vmess
-  server: 186.241.190.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: Github TJ 04 ATSRSD
   type: vmess
-  server: 186.241.190.15
+  server: 186.241.190.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
