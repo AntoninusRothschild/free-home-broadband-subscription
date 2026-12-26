@@ -14,8 +14,20 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: Github TH 02 ATSRSD
+  type: vless
+  server: 119.59.98.52
+  port: 443
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: Github TH 03 ATSRSD
   type: vmess
   server: 82.110.49.15
   port: 11371
@@ -26,28 +38,19 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github TH 03 ATSRSD
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: Github TH 04 ATSRSD
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: Github TH 05 ATSRSD
   type: vmess
   server: 82.110.49.15
@@ -72,6 +75,39 @@ proxies:
   servername: ''
 - name: Github TH 07 ATSRSD
   type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github TH 08 ATSRSD
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github TH 09 ATSRSD
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github TH 10 ATSRSD
+  type: vmess
   server: 82.110.49.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -81,7 +117,30 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github TH 08 ATSRSD
+- name: Github TH 11 ATSRSD
+  type: vless
+  server: 119.59.98.52
+  port: 443
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: Github TH 12 ATSRSD
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Github TH 13 ATSRSD
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -94,67 +153,6 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
-- name: Github TH 09 ATSRSD
-  type: vless
-  server: 119.59.98.52
-  port: 443
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: Github TH 10 ATSRSD
-  type: vless
-  server: 119.59.98.52
-  port: 443
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: Github TH 11 ATSRSD
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: Github TH 12 ATSRSD
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github TH 13 ATSRSD
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
