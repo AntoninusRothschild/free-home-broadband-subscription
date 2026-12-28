@@ -33,6 +33,20 @@ proxies:
     headers:
       Host: aws23-5f99.ir-learn.com
 - name: Github IE 03 ATSRSD
+  type: vless
+  server: 34.255.236.200
+  port: 443
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws23-5f99.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: 34.255.236.200
+- name: Github IE 04 ATSRSD
   type: vmess
   server: 151.245.149.17
   port: 1270
@@ -43,17 +57,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.245.149.17
-- name: Github IE 04 ATSRSD
-  type: vmess
-  server: 151.245.149.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.245.149.8
 - name: Github IE 05 ATSRSD
   type: vless
   server: 63.33.112.153
@@ -68,6 +71,31 @@ proxies:
     path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
     headers:
       Host: 63.33.112.153
+- name: Github IE 06 ATSRSD
+  type: vless
+  server: 34.255.236.200
+  port: 443
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws23-5f99.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: aws23-5f99.ir-learn.com
+- name: Github IE 07 ATSRSD
+  type: vmess
+  server: 151.245.149.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.245.149.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,6 +106,8 @@ proxy-groups:
   - Github IE 03 ATSRSD
   - Github IE 04 ATSRSD
   - Github IE 05 ATSRSD
+  - Github IE 06 ATSRSD
+  - Github IE 07 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,5 +118,7 @@ proxy-groups:
   - Github IE 03 ATSRSD
   - Github IE 04 ATSRSD
   - Github IE 05 ATSRSD
+  - Github IE 06 ATSRSD
+  - Github IE 07 ATSRSD
 rules:
 - MATCH,PROXIES

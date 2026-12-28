@@ -5,242 +5,97 @@ mode: rule
 log-level: info
 proxies:
 - name: Github OTHER 01 ATSRSD
-  type: vless
-  server: 172.67.160.192
+  type: vmess
+  server: gdp-permalink-miscellaneous-canal.trycloudflare.com
   port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: nuclear.us.kg
+  servername: gdp-permalink-miscellaneous-canal.trycloudflare.com
   network: ws
   ws-opts:
-    path: /free/103.101.153.32:443
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
     headers:
-      Host: nuclear.us.kg
+      Host: gdp-permalink-miscellaneous-canal.trycloudflare.com
 - name: Github OTHER 02 ATSRSD
-  type: vless
-  server: 104.18.8.55
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  type: vmess
+  server: 104.18.19.2
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /
+    path: /lMnsZUN4/
     headers:
-      Host: xx.jimobenpao.com
+      Host: v2ray1.dozapp.xyz
 - name: Github OTHER 03 ATSRSD
   type: vless
-  server: 104.18.41.190
+  server: 104.16.230.132
   port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ex3r.qzz.io
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /sg-orcl
+    path: /AXiiovrXQp
     headers:
-      Host: ex3r.qzz.io
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 - name: Github OTHER 04 ATSRSD
-  type: vless
-  server: 172.64.149.65
+  type: vmess
+  server: 104.16.230.132
   port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  servername: florida-secret-amazing-roll.trycloudflare.com
   network: ws
   ws-opts:
-    path: /
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
     headers:
-      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+      Host: florida-secret-amazing-roll.trycloudflare.com
 - name: Github OTHER 05 ATSRSD
-  type: vless
-  server: 172.67.160.192
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: nuclear.us.kg
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /free/1.226.227.169:50001
+    path: /lMnsZUN4/
     headers:
-      Host: nuclear.us.kg
+      Host: v2ray1.dozapp.xyz
 - name: Github OTHER 06 ATSRSD
   type: vless
-  server: 104.16.180.112
+  server: 104.16.231.132
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /
+    path: /AXiiovrXQp
     headers:
-      Host: xx.jimobenpao.com
-- name: Github OTHER 07 ATSRSD
-  type: vless
-  server: 104.21.14.232
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: nuclear.us.kg
-  network: ws
-  ws-opts:
-    path: /free/1.226.227.169:50001
-    headers:
-      Host: nuclear.us.kg
-- name: Github OTHER 08 ATSRSD
-  type: vless
-  server: 104.20.28.233
-  port: 443
-  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: e33xr.qzz.io
-  network: ws
-  ws-opts:
-    path: /id-amz
-    headers:
-      Host: e33xr.qzz.io
-- name: Github OTHER 09 ATSRSD
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: Github OTHER 10 ATSRSD
-  type: vless
-  server: 172.66.214.132
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: Github OTHER 11 ATSRSD
-  type: vless
-  server: xx.jimobenpao.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: Github OTHER 12 ATSRSD
-  type: vless
-  server: xx.jimobenpao.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: Github OTHER 13 ATSRSD
-  type: vless
-  server: 104.17.139.125
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: Github OTHER 14 ATSRSD
-  type: vless
-  server: 172.64.147.154
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-- name: Github OTHER 15 ATSRSD
-  type: vless
-  server: 104.18.40.199
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: Github OTHER 16 ATSRSD
-  type: vless
-  server: 104.18.40.199
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: Github OTHER 17 ATSRSD
-  type: vless
-  server: 172.64.146.66
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ex3r.qzz.io
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -252,17 +107,6 @@ proxy-groups:
   - Github OTHER 04 ATSRSD
   - Github OTHER 05 ATSRSD
   - Github OTHER 06 ATSRSD
-  - Github OTHER 07 ATSRSD
-  - Github OTHER 08 ATSRSD
-  - Github OTHER 09 ATSRSD
-  - Github OTHER 10 ATSRSD
-  - Github OTHER 11 ATSRSD
-  - Github OTHER 12 ATSRSD
-  - Github OTHER 13 ATSRSD
-  - Github OTHER 14 ATSRSD
-  - Github OTHER 15 ATSRSD
-  - Github OTHER 16 ATSRSD
-  - Github OTHER 17 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -274,16 +118,5 @@ proxy-groups:
   - Github OTHER 04 ATSRSD
   - Github OTHER 05 ATSRSD
   - Github OTHER 06 ATSRSD
-  - Github OTHER 07 ATSRSD
-  - Github OTHER 08 ATSRSD
-  - Github OTHER 09 ATSRSD
-  - Github OTHER 10 ATSRSD
-  - Github OTHER 11 ATSRSD
-  - Github OTHER 12 ATSRSD
-  - Github OTHER 13 ATSRSD
-  - Github OTHER 14 ATSRSD
-  - Github OTHER 15 ATSRSD
-  - Github OTHER 16 ATSRSD
-  - Github OTHER 17 ATSRSD
 rules:
 - MATCH,PROXIES
