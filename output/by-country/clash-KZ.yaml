@@ -22,38 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github KZ 03 ATSRSD
-  type: vmess
-  server: 89.44.193.52
-  port: 443
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /7788/secret
-    headers:
-      Host: ''
-- name: Github KZ 04 ATSRSD
-  type: vmess
-  server: 89.44.193.52
-  port: 443
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /7788/secret
-    headers:
-      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,8 +29,6 @@ proxy-groups:
   - AUTO
   - Github KZ 01 ATSRSD
   - Github KZ 02 ATSRSD
-  - Github KZ 03 ATSRSD
-  - Github KZ 04 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -70,7 +36,5 @@ proxy-groups:
   proxies:
   - Github KZ 01 ATSRSD
   - Github KZ 02 ATSRSD
-  - Github KZ 03 ATSRSD
-  - Github KZ 04 ATSRSD
 rules:
 - MATCH,PROXIES

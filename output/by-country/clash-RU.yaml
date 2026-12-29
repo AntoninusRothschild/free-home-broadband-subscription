@@ -13,29 +13,6 @@ proxies:
   udp: true
 - name: Github RU 02 ATSRSD
   type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: Github RU 03 ATSRSD
-  type: vless
-  server: 81.163.22.114
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-- name: Github RU 04 ATSRSD
-  type: vless
   server: 95.129.236.176
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -48,14 +25,49 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
+- name: Github RU 03 ATSRSD
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: Github RU 04 ATSRSD
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 - name: Github RU 05 ATSRSD
+  type: ss
+  server: 185.184.128.1
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  udp: true
+- name: Github RU 06 ATSRSD
   type: ss
   server: 136.176.124.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github RU 06 ATSRSD
+- name: Github RU 07 ATSRSD
   type: vmess
   server: 136.176.124.8
   port: 1270
@@ -77,6 +89,7 @@ proxy-groups:
   - Github RU 04 ATSRSD
   - Github RU 05 ATSRSD
   - Github RU 06 ATSRSD
+  - Github RU 07 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,5 +101,6 @@ proxy-groups:
   - Github RU 04 ATSRSD
   - Github RU 05 ATSRSD
   - Github RU 06 ATSRSD
+  - Github RU 07 ATSRSD
 rules:
 - MATCH,PROXIES
