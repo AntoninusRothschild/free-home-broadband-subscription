@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: Github TW 01 ATSRSD
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: Github TW 02 ATSRSD
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -27,6 +27,17 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: Github TW 03 ATSRSD
+  type: vmess
+  server: 136.176.200.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github TW 04 ATSRSD
   type: vmess
   server: 136.176.200.15
   port: 11371
@@ -37,10 +48,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github TW 04 ATSRSD
+- name: Github TW 05 ATSRSD
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -48,17 +59,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github TW 05 ATSRSD
-  type: vmess
-  server: 136.176.200.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: Github TW 06 ATSRSD
   type: vmess
   server: 136.176.200.15
@@ -72,8 +72,8 @@ proxies:
   servername: xmfhlpy.com
 - name: Github TW 07 ATSRSD
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -83,8 +83,8 @@ proxies:
   servername: ''
 - name: Github TW 08 ATSRSD
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -102,11 +102,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: Github TW 10 ATSRSD
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -127,7 +127,7 @@ proxies:
   servername: ''
 - name: Github TW 12 ATSRSD
   type: vmess
-  server: 136.176.200.17
+  server: 136.176.200.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
