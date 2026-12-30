@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: Github GR 02 ATSRSD
   type: vmess
   server: 82.47.179.17
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: Github GR 05 ATSRSD
   type: vmess
   server: 82.47.179.17
