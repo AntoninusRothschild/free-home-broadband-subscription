@@ -14,26 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: Github CZ 02 ATSRSD
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: Github CZ 03 ATSRSD
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: Github CZ 04 ATSRSD
   type: vmess
   server: 91.146.124.8
   port: 1270
@@ -43,61 +25,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: Github CZ 05 ATSRSD
-  type: vless
-  server: 81.2.237.88
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: Github CZ 06 ATSRSD
+  servername: None
+- name: Github CZ 03 ATSRSD
   type: ss
   server: 152.233.16.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github CZ 07 ATSRSD
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: Github CZ 08 ATSRSD
-  type: vless
-  server: 81.2.237.88
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: Github CZ 09 ATSRSD
-  type: vless
-  server: 81.2.237.88
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: Github CZ 10 ATSRSD
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.146.124.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -106,13 +41,6 @@ proxy-groups:
   - Github CZ 01 ATSRSD
   - Github CZ 02 ATSRSD
   - Github CZ 03 ATSRSD
-  - Github CZ 04 ATSRSD
-  - Github CZ 05 ATSRSD
-  - Github CZ 06 ATSRSD
-  - Github CZ 07 ATSRSD
-  - Github CZ 08 ATSRSD
-  - Github CZ 09 ATSRSD
-  - Github CZ 10 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -121,12 +49,5 @@ proxy-groups:
   - Github CZ 01 ATSRSD
   - Github CZ 02 ATSRSD
   - Github CZ 03 ATSRSD
-  - Github CZ 04 ATSRSD
-  - Github CZ 05 ATSRSD
-  - Github CZ 06 ATSRSD
-  - Github CZ 07 ATSRSD
-  - Github CZ 08 ATSRSD
-  - Github CZ 09 ATSRSD
-  - Github CZ 10 ATSRSD
 rules:
 - MATCH,PROXIES

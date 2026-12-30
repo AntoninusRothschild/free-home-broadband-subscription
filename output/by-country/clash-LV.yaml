@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: Github LV 01 ATSRSD
   type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Github LV 02 ATSRSD
-  type: vmess
   server: 87.82.206.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,6 +15,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: Github LV 02 ATSRSD
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: Github LV 03 ATSRSD
   type: vmess
   server: 87.82.206.15
@@ -39,6 +39,17 @@ proxies:
   servername: xmfhlpy.com
 - name: Github LV 04 ATSRSD
   type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github LV 05 ATSRSD
+  type: vmess
   server: 87.82.206.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -48,20 +59,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.206.6
-- name: Github LV 05 ATSRSD
-  type: vless
-  server: 31.56.197.165
-  port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: shazam.wbciran.com
-  network: ws
-  ws-opts:
-    path: /usiHjIz
-    headers:
-      Host: shazam.wbciran.com
 - name: Github LV 06 ATSRSD
   type: vmess
   server: 87.82.206.8
@@ -73,17 +70,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: Github LV 07 ATSRSD
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -95,7 +81,6 @@ proxy-groups:
   - Github LV 04 ATSRSD
   - Github LV 05 ATSRSD
   - Github LV 06 ATSRSD
-  - Github LV 07 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -107,6 +92,5 @@ proxy-groups:
   - Github LV 04 ATSRSD
   - Github LV 05 ATSRSD
   - Github LV 06 ATSRSD
-  - Github LV 07 ATSRSD
 rules:
 - MATCH,PROXIES
