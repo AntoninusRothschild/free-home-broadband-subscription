@@ -14,8 +14,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 207.210.103.6
+  servername: None
 - name: Github CL 02 ATSRSD
+  type: vmess
+  server: 207.210.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 207.210.103.6
+- name: Github CL 03 ATSRSD
+  type: vmess
+  server: 207.210.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github CL 04 ATSRSD
   type: ss
   server: 207.210.103.18
   port: 19999
@@ -29,6 +51,8 @@ proxy-groups:
   - AUTO
   - Github CL 01 ATSRSD
   - Github CL 02 ATSRSD
+  - Github CL 03 ATSRSD
+  - Github CL 04 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +60,7 @@ proxy-groups:
   proxies:
   - Github CL 01 ATSRSD
   - Github CL 02 ATSRSD
+  - Github CL 03 ATSRSD
+  - Github CL 04 ATSRSD
 rules:
 - MATCH,PROXIES
