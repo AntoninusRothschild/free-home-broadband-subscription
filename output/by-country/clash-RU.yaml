@@ -33,34 +33,6 @@ proxies:
     headers:
       Host: cdn.dobrotogether.fun
 - name: Github RU 03 ATSRSD
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: Github RU 04 ATSRSD
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-  udp: true
-- name: Github RU 05 ATSRSD
-  type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: Github RU 06 ATSRSD
   type: vless
   server: 95.129.236.176
   port: 443
@@ -74,7 +46,49 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
+- name: Github RU 04 ATSRSD
+  type: vless
+  server: 104.21.19.28
+  port: 443
+  uuid: 3e2bbfcd-a54e-469b-8f48-94b56e5a70a6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: msg-queue-149b8c-gw.monitor-hub-d73f45.workers.dev
+  network: ws
+  ws-opts:
+    path: /01b6fe8d1179dfdf?ed=2560
+    headers:
+      Host: msg-queue-149b8c-gw.monitor-hub-d73f45.workers.dev
+- name: Github RU 05 ATSRSD
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: Github RU 06 ATSRSD
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  udp: true
 - name: Github RU 07 ATSRSD
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: Github RU 08 ATSRSD
   type: ss
   server: 136.176.124.9
   port: 19999
@@ -93,6 +107,7 @@ proxy-groups:
   - Github RU 05 ATSRSD
   - Github RU 06 ATSRSD
   - Github RU 07 ATSRSD
+  - Github RU 08 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -105,5 +120,6 @@ proxy-groups:
   - Github RU 05 ATSRSD
   - Github RU 06 ATSRSD
   - Github RU 07 ATSRSD
+  - Github RU 08 ATSRSD
 rules:
 - MATCH,PROXIES
