@@ -14,49 +14,13 @@ proxies:
   skip-cert-verify: true
   servername: s.vnexjet.ir
 - name: Github FI 02 ATSRSD
-  type: vless
-  server: 84.22.150.39
-  port: 7443
-  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
-- name: Github FI 03 ATSRSD
-  type: vmess
-  server: 107.149.35.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github FI 04 ATSRSD
-  type: vmess
-  server: 107.149.35.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github FI 05 ATSRSD
   type: ss
   server: 213.176.92.148
   port: 40647
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
-- name: Github FI 06 ATSRSD
+- name: Github FI 03 ATSRSD
   type: vmess
   server: 107.149.35.17
   port: 1270
@@ -67,7 +31,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: Github FI 07 ATSRSD
+- name: Github FI 04 ATSRSD
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github FI 05 ATSRSD
   type: vless
   server: f-input-1.kryvento.ir
   port: 443
@@ -86,8 +61,6 @@ proxy-groups:
   - Github FI 03 ATSRSD
   - Github FI 04 ATSRSD
   - Github FI 05 ATSRSD
-  - Github FI 06 ATSRSD
-  - Github FI 07 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -98,7 +71,5 @@ proxy-groups:
   - Github FI 03 ATSRSD
   - Github FI 04 ATSRSD
   - Github FI 05 ATSRSD
-  - Github FI 06 ATSRSD
-  - Github FI 07 ATSRSD
 rules:
 - MATCH,PROXIES

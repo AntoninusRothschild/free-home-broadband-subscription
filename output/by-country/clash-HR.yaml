@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: Github HR 01 ATSRSD
   type: vmess
-  server: 82.47.142.6
-  port: 11371
+  server: 82.47.142.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -25,14 +25,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.142.6
+  servername: ''
 - name: Github HR 03 ATSRSD
-  type: ss
-  server: 79.127.144.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 82.47.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: Github HR 04 ATSRSD
   type: vmess
   server: 82.47.142.17
@@ -46,7 +50,7 @@ proxies:
   servername: ''
 - name: Github HR 05 ATSRSD
   type: vmess
-  server: 82.47.142.17
+  server: 82.47.142.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,8 +58,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 82.47.142.8
 - name: Github HR 06 ATSRSD
+  type: ss
+  server: 79.127.144.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github HR 07 ATSRSD
   type: vmess
   server: 82.47.142.6
   port: 11371
@@ -65,10 +76,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: Github HR 07 ATSRSD
+  servername: 82.47.142.6
+- name: Github HR 08 ATSRSD
   type: vmess
-  server: 82.47.142.8
+  server: 82.47.142.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -76,7 +87,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.47.142.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -89,6 +100,7 @@ proxy-groups:
   - Github HR 05 ATSRSD
   - Github HR 06 ATSRSD
   - Github HR 07 ATSRSD
+  - Github HR 08 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -101,5 +113,6 @@ proxy-groups:
   - Github HR 05 ATSRSD
   - Github HR 06 ATSRSD
   - Github HR 07 ATSRSD
+  - Github HR 08 ATSRSD
 rules:
 - MATCH,PROXIES
