@@ -6,18 +6,7 @@ log-level: info
 proxies:
 - name: Github BR 01 ATSRSD
   type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: Github BR 02 ATSRSD
-  type: vmess
-  server: 151.244.213.51
+  server: 151.244.213.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -26,18 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: Github BR 03 ATSRSD
-  type: vmess
-  server: 151.244.213.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: Github BR 04 ATSRSD
+- name: Github BR 02 ATSRSD
   type: vmess
   server: 151.244.213.17
   port: 1270
@@ -48,29 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.17
-- name: Github BR 05 ATSRSD
-  type: vmess
-  server: 151.244.213.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.53
-- name: Github BR 06 ATSRSD
-  type: vmess
-  server: 151.244.213.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.8
-- name: Github BR 07 ATSRSD
+- name: Github BR 03 ATSRSD
   type: vmess
   server: 151.244.213.6
   port: 11371
@@ -81,7 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: Github BR 08 ATSRSD
+- name: Github BR 04 ATSRSD
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -92,18 +48,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: Github BR 09 ATSRSD
-  type: vmess
-  server: 151.244.213.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: Github BR 10 ATSRSD
+- name: Github BR 05 ATSRSD
   type: vmess
   server: 151.244.213.26
   port: 1270
@@ -113,41 +58,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.26
-- name: Github BR 11 ATSRSD
-  type: vmess
-  server: 151.244.213.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.44
-- name: Github BR 12 ATSRSD
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: Github BR 13 ATSRSD
-  type: vmess
-  server: 151.244.213.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: None
-- name: Github BR 14 ATSRSD
+- name: Github BR 06 ATSRSD
   type: vmess
   server: 151.244.213.33
   port: 11371
@@ -158,7 +70,62 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: Github BR 15 ATSRSD
+- name: Github BR 07 ATSRSD
+  type: vmess
+  server: 151.244.213.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github BR 08 ATSRSD
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github BR 09 ATSRSD
+  type: vmess
+  server: 151.245.115.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github BR 10 ATSRSD
+  type: vmess
+  server: 103.14.27.207
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: Github BR 11 ATSRSD
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github BR 12 ATSRSD
   type: ss
   server: 103.14.27.239
   port: 19999
@@ -182,9 +149,6 @@ proxy-groups:
   - Github BR 10 ATSRSD
   - Github BR 11 ATSRSD
   - Github BR 12 ATSRSD
-  - Github BR 13 ATSRSD
-  - Github BR 14 ATSRSD
-  - Github BR 15 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -202,8 +166,5 @@ proxy-groups:
   - Github BR 10 ATSRSD
   - Github BR 11 ATSRSD
   - Github BR 12 ATSRSD
-  - Github BR 13 ATSRSD
-  - Github BR 14 ATSRSD
-  - Github BR 15 ATSRSD
 rules:
 - MATCH,PROXIES

@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 185.222.203.17
+  servername: None
 - name: Github PT 04 ATSRSD
   type: vmess
   server: 185.222.203.17
@@ -43,7 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 185.222.203.17
 - name: Github PT 05 ATSRSD
   type: ss
   server: 185.222.203.9
@@ -51,28 +51,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Github PT 06 ATSRSD
-  type: vmess
-  server: 185.222.203.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: Github PT 07 ATSRSD
-  type: vmess
-  server: 185.222.203.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,8 +61,6 @@ proxy-groups:
   - Github PT 03 ATSRSD
   - Github PT 04 ATSRSD
   - Github PT 05 ATSRSD
-  - Github PT 06 ATSRSD
-  - Github PT 07 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -95,7 +71,5 @@ proxy-groups:
   - Github PT 03 ATSRSD
   - Github PT 04 ATSRSD
   - Github PT 05 ATSRSD
-  - Github PT 06 ATSRSD
-  - Github PT 07 ATSRSD
 rules:
 - MATCH,PROXIES
