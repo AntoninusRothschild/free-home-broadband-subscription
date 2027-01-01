@@ -6,35 +6,37 @@ log-level: info
 proxies:
 - name: Github OTHER 01 ATSRSD
   type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 104.16.231.132
+  port: 443
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /
+    path: /AXiiovrXQp
     headers:
-      Host: site.check-looks.space
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 - name: Github OTHER 02 ATSRSD
-  type: vless
-  server: 172.67.247.113
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  type: vmess
+  server: 172.64.155.209
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    path: /lMnsZUN4/
     headers:
-      Host: site.check-looks.space
+      Host: v2ray1.dozapp.xyz
 - name: Github OTHER 03 ATSRSD
   type: vmess
-  server: 104.18.32.47
+  server: 104.25.157.90
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -49,46 +51,21 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
 - name: Github OTHER 04 ATSRSD
-  type: vless
-  server: 104.18.1.1
-  port: 443
-  uuid: 78b9ac78-ebdf-4e51-8114-f6b0cd6d2169
+  type: vmess
+  server: 104.18.37.116
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sErVER15.PEeKCOnF1-741.wOrkErs.Dev.
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /
+    path: /lMnsZUN4/
     headers:
-      Host: server15.peekconf1-741.workers.dev.
-- name: Github OTHER 05 ATSRSD
-  type: vless
-  server: eu02.123450908.xyz
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: Github OTHER 06 ATSRSD
-  type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -98,8 +75,6 @@ proxy-groups:
   - Github OTHER 02 ATSRSD
   - Github OTHER 03 ATSRSD
   - Github OTHER 04 ATSRSD
-  - Github OTHER 05 ATSRSD
-  - Github OTHER 06 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -109,7 +84,5 @@ proxy-groups:
   - Github OTHER 02 ATSRSD
   - Github OTHER 03 ATSRSD
   - Github OTHER 04 ATSRSD
-  - Github OTHER 05 ATSRSD
-  - Github OTHER 06 ATSRSD
 rules:
 - MATCH,PROXIES
