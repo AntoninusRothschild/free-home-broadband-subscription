@@ -4,30 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: Github AE 01 ATSRSD
-  type: vless
-  server: 84.235.244.108
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+- name: Github HK 01 (家宽) ATSRSD
+  type: vmess
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
-      Host: uae.unixzone.us
+      Host: www.bing.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - Github AE 01 ATSRSD
+  - Github HK 01 (家宽) ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - Github AE 01 ATSRSD
+  - Github HK 01 (家宽) ATSRSD
 rules:
 - MATCH,PROXIES

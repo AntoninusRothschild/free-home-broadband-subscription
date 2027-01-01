@@ -5,8 +5,36 @@ mode: rule
 log-level: info
 proxies:
 - name: Github OTHER 01 ATSRSD
+  type: vless
+  server: 188.114.97.6
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: Github OTHER 02 ATSRSD
+  type: vless
+  server: 172.67.247.113
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: site.check-looks.space
+- name: Github OTHER 03 ATSRSD
   type: vmess
-  server: 172.64.155.209
+  server: 104.18.32.47
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -20,34 +48,47 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: Github OTHER 02 ATSRSD
+- name: Github OTHER 04 ATSRSD
   type: vless
-  server: 188.114.97.3
+  server: 104.18.1.1
   port: 443
-  uuid: 72f10005-8849-4072-b081-db3258c1350f
+  uuid: 78b9ac78-ebdf-4e51-8114-f6b0cd6d2169
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
+  servername: sErVER15.PEeKCOnF1-741.wOrkErs.Dev.
   network: ws
   ws-opts:
-    path: telegram+channel+:+@pandavpntc
+    path: /
     headers:
-      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-- name: Github OTHER 03 ATSRSD
+      Host: server15.peekconf1-741.workers.dev.
+- name: Github OTHER 05 ATSRSD
   type: vless
-  server: 188.114.97.3
-  port: 443
-  uuid: 72f10005-8849-4072-b081-db3258c1350f
+  server: eu02.123450908.xyz
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: Github OTHER 06 ATSRSD
+  type: vless
+  server: 188.114.97.6
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /fp=chrome
+    path: /
     headers:
-      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,6 +97,9 @@ proxy-groups:
   - Github OTHER 01 ATSRSD
   - Github OTHER 02 ATSRSD
   - Github OTHER 03 ATSRSD
+  - Github OTHER 04 ATSRSD
+  - Github OTHER 05 ATSRSD
+  - Github OTHER 06 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,5 +108,8 @@ proxy-groups:
   - Github OTHER 01 ATSRSD
   - Github OTHER 02 ATSRSD
   - Github OTHER 03 ATSRSD
+  - Github OTHER 04 ATSRSD
+  - Github OTHER 05 ATSRSD
+  - Github OTHER 06 ATSRSD
 rules:
 - MATCH,PROXIES

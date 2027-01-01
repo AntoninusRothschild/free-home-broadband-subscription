@@ -17,7 +17,7 @@ proxies:
   servername: xmfhlpy.com
 - name: Github TH 02 ATSRSD
   type: vmess
-  server: 82.110.49.15
+  server: 82.110.49.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: Github TH 03 ATSRSD
   type: vmess
   server: 82.110.49.17
@@ -50,7 +50,7 @@ proxies:
   servername: ''
 - name: Github TH 05 ATSRSD
   type: vmess
-  server: 82.110.49.6
+  server: 82.110.49.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,20 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: Github TH 06 ATSRSD
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -82,7 +69,6 @@ proxy-groups:
   - Github TH 03 ATSRSD
   - Github TH 04 ATSRSD
   - Github TH 05 ATSRSD
-  - Github TH 06 ATSRSD
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -93,6 +79,5 @@ proxy-groups:
   - Github TH 03 ATSRSD
   - Github TH 04 ATSRSD
   - Github TH 05 ATSRSD
-  - Github TH 06 ATSRSD
 rules:
 - MATCH,PROXIES
