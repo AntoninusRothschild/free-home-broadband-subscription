@@ -6,6 +6,38 @@ log-level: info
 proxies:
 - name: Github MY 01 ATSRSD
   type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: Github MY 02 ATSRSD
+  type: vless
+  server: 2.28.55.241
+  port: 443
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bvymczyhm7.ts.edui.bbroot.com
+  network: ws
+  ws-opts:
+    path: /pg/li8571-f86256e9bb5299f2
+    headers:
+      Host: bvymczyhm7.ts.edui.bbroot.com
+- name: Github MY 03 ATSRSD
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: Github MY 04 ATSRSD
+  type: vmess
   server: 151.244.14.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,34 +47,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.14.8
-- name: Github MY 02 ATSRSD
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github MY 03 ATSRSD
-  type: ss
-  server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github MY 04 ATSRSD
-  type: vmess
-  server: 151.244.14.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: Github MY 05 ATSRSD
   type: vmess
-  server: 151.244.14.17
+  server: 152.233.3.33
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -52,16 +59,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: Github MY 06 ATSRSD
-  type: vmess
+  type: ss
   server: 152.233.3.33
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: Github MY 07 ATSRSD
   type: vmess
   server: 151.244.14.17
@@ -74,15 +77,8 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: Github MY 08 ATSRSD
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: Github MY 09 ATSRSD
   type: vmess
-  server: 152.233.3.33
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -91,6 +87,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: Github MY 09 ATSRSD
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: Github MY 10 ATSRSD
   type: vmess
   server: 151.244.14.8
